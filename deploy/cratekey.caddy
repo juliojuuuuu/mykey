@@ -1,0 +1,14 @@
+# À copier dans ~/proxy/sites/cratekey.caddy sur le VPS (un fichier par projet : on ne touche JAMAIS à ceux des autres).
+# Puis recharger sans coupure :  cd ~/proxy && docker compose exec caddy caddy reload --config /etc/caddy/Caddyfile
+# HTTPS : certificat Let's Encrypt obtenu et renouvelé automatiquement par Caddy.
+
+cratekey.julioju.com {
+	encode zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+
+	reverse_proxy cratekey-web:3000
+}

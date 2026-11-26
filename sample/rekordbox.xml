@@ -1,0 +1,958 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<DJ_PLAYLISTS Version="1.0.0">
+  <PRODUCT Name="CrateKey" Version="0.1.0" Company="CrateKey"/>
+  <COLLECTION Entries="10">
+    <TRACK TrackID="1" Name="- FonD-[aNt AuX EpiN]-aRDs" Artist="prequelle - [ Lityk" Genre="turfu" Kind="MP3 File" Size="10418551" TotalTime="432" AverageBpm="160.00" SampleRate="44100" Comments="9B | E7 | 160" Rating="0" Location="file://localhost/D:/Dev/CrateKey/music%20test/-%20FonD-%5BaNt%20AuX%20EpiN%5D-aRDs.mp3" Tonality="9B" Colour="0xFFA500">
+      <TEMPO Inizio="0.046" Bpm="160.00" Metro="4/4" Battito="2"/>
+      <POSITION_MARK Name="intro" Type="0" Start="1.171" Num="0" Red="40" Green="120" Blue="255"/>
+      <POSITION_MARK Name="drop" Type="0" Start="109.171" Num="1" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="build" Type="0" Start="193.171" Num="2" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="205.171" Num="3" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="0" Type="0" Start="0.046" Num="-1"/>
+      <POSITION_MARK Name="16" Type="0" Start="6.046" Num="-1"/>
+      <POSITION_MARK Name="32" Type="0" Start="12.046" Num="-1"/>
+      <POSITION_MARK Name="48" Type="0" Start="18.046" Num="-1"/>
+      <POSITION_MARK Name="64" Type="0" Start="24.046" Num="-1"/>
+      <POSITION_MARK Name="80" Type="0" Start="30.046" Num="-1"/>
+      <POSITION_MARK Name="96" Type="0" Start="36.046" Num="-1"/>
+      <POSITION_MARK Name="112" Type="0" Start="42.046" Num="-1"/>
+      <POSITION_MARK Name="128" Type="0" Start="48.046" Num="-1"/>
+      <POSITION_MARK Name="144" Type="0" Start="54.046" Num="-1"/>
+      <POSITION_MARK Name="160" Type="0" Start="60.046" Num="-1"/>
+      <POSITION_MARK Name="176" Type="0" Start="66.046" Num="-1"/>
+      <POSITION_MARK Name="192" Type="0" Start="72.046" Num="-1"/>
+      <POSITION_MARK Name="208" Type="0" Start="78.046" Num="-1"/>
+      <POSITION_MARK Name="224" Type="0" Start="84.046" Num="-1"/>
+      <POSITION_MARK Name="240" Type="0" Start="90.046" Num="-1"/>
+      <POSITION_MARK Name="256" Type="0" Start="96.046" Num="-1"/>
+      <POSITION_MARK Name="272" Type="0" Start="102.046" Num="-1"/>
+      <POSITION_MARK Name="288" Type="0" Start="108.046" Num="-1"/>
+      <POSITION_MARK Name="304" Type="0" Start="114.046" Num="-1"/>
+      <POSITION_MARK Name="320" Type="0" Start="120.046" Num="-1"/>
+      <POSITION_MARK Name="336" Type="0" Start="126.046" Num="-1"/>
+      <POSITION_MARK Name="352" Type="0" Start="132.046" Num="-1"/>
+      <POSITION_MARK Name="368" Type="0" Start="138.046" Num="-1"/>
+      <POSITION_MARK Name="384" Type="0" Start="144.046" Num="-1"/>
+      <POSITION_MARK Name="400" Type="0" Start="150.046" Num="-1"/>
+      <POSITION_MARK Name="416" Type="0" Start="156.046" Num="-1"/>
+      <POSITION_MARK Name="432" Type="0" Start="162.046" Num="-1"/>
+      <POSITION_MARK Name="448" Type="0" Start="168.046" Num="-1"/>
+      <POSITION_MARK Name="464" Type="0" Start="174.046" Num="-1"/>
+      <POSITION_MARK Name="480" Type="0" Start="180.046" Num="-1"/>
+      <POSITION_MARK Name="496" Type="0" Start="186.046" Num="-1"/>
+      <POSITION_MARK Name="512" Type="0" Start="192.046" Num="-1"/>
+      <POSITION_MARK Name="528" Type="0" Start="198.046" Num="-1"/>
+      <POSITION_MARK Name="544" Type="0" Start="204.046" Num="-1"/>
+      <POSITION_MARK Name="560" Type="0" Start="210.046" Num="-1"/>
+      <POSITION_MARK Name="576" Type="0" Start="216.046" Num="-1"/>
+      <POSITION_MARK Name="592" Type="0" Start="222.046" Num="-1"/>
+      <POSITION_MARK Name="608" Type="0" Start="228.046" Num="-1"/>
+      <POSITION_MARK Name="624" Type="0" Start="234.046" Num="-1"/>
+      <POSITION_MARK Name="640" Type="0" Start="240.046" Num="-1"/>
+      <POSITION_MARK Name="656" Type="0" Start="246.046" Num="-1"/>
+      <POSITION_MARK Name="672" Type="0" Start="252.046" Num="-1"/>
+      <POSITION_MARK Name="688" Type="0" Start="258.046" Num="-1"/>
+      <POSITION_MARK Name="704" Type="0" Start="264.046" Num="-1"/>
+      <POSITION_MARK Name="720" Type="0" Start="270.046" Num="-1"/>
+      <POSITION_MARK Name="736" Type="0" Start="276.046" Num="-1"/>
+      <POSITION_MARK Name="752" Type="0" Start="282.046" Num="-1"/>
+      <POSITION_MARK Name="768" Type="0" Start="288.046" Num="-1"/>
+      <POSITION_MARK Name="784" Type="0" Start="294.046" Num="-1"/>
+      <POSITION_MARK Name="800" Type="0" Start="300.046" Num="-1"/>
+      <POSITION_MARK Name="816" Type="0" Start="306.046" Num="-1"/>
+      <POSITION_MARK Name="832" Type="0" Start="312.046" Num="-1"/>
+      <POSITION_MARK Name="848" Type="0" Start="318.046" Num="-1"/>
+      <POSITION_MARK Name="864" Type="0" Start="324.046" Num="-1"/>
+      <POSITION_MARK Name="880" Type="0" Start="330.046" Num="-1"/>
+      <POSITION_MARK Name="896" Type="0" Start="336.046" Num="-1"/>
+      <POSITION_MARK Name="912" Type="0" Start="342.046" Num="-1"/>
+      <POSITION_MARK Name="928" Type="0" Start="348.046" Num="-1"/>
+      <POSITION_MARK Name="944" Type="0" Start="354.046" Num="-1"/>
+      <POSITION_MARK Name="960" Type="0" Start="360.046" Num="-1"/>
+      <POSITION_MARK Name="976" Type="0" Start="366.046" Num="-1"/>
+      <POSITION_MARK Name="992" Type="0" Start="372.046" Num="-1"/>
+      <POSITION_MARK Name="1008" Type="0" Start="378.046" Num="-1"/>
+      <POSITION_MARK Name="1024" Type="0" Start="384.046" Num="-1"/>
+      <POSITION_MARK Name="1040" Type="0" Start="390.046" Num="-1"/>
+      <POSITION_MARK Name="1056" Type="0" Start="396.046" Num="-1"/>
+      <POSITION_MARK Name="1072" Type="0" Start="402.046" Num="-1"/>
+      <POSITION_MARK Name="1088" Type="0" Start="408.046" Num="-1"/>
+      <POSITION_MARK Name="1104" Type="0" Start="414.046" Num="-1"/>
+      <POSITION_MARK Name="1120" Type="0" Start="420.046" Num="-1"/>
+      <POSITION_MARK Name="1136" Type="0" Start="426.046" Num="-1"/>
+      <POSITION_MARK Name="1152" Type="0" Start="432.046" Num="-1"/>
+      <POSITION_MARK Name="Loop intro" Type="4" Start="1.171" End="4.171" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="2" Name="100% Puro" Artist="DE$" Genre="" Kind="MP3 File" Size="10135101" TotalTime="407" AverageBpm="162.00" SampleRate="44100" Comments="4B | E7 | 162" Rating="0" Location="file://localhost/D:/Dev/CrateKey/music%20test/100_%20Puro.mp3" Tonality="4B" Colour="0xFFA500">
+      <TEMPO Inizio="0.007" Bpm="162.00" Metro="4/4" Battito="2"/>
+      <POSITION_MARK Name="intro" Type="0" Start="1.118" Num="0" Red="40" Green="120" Blue="255"/>
+      <POSITION_MARK Name="build" Type="0" Start="84.081" Num="1" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="95.933" Num="2" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="build" Type="0" Start="107.785" Num="3" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="119.637" Num="4" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="breakdown" Type="0" Start="178.896" Num="5" Red="40" Green="200" Blue="80"/>
+      <POSITION_MARK Name="drop" Type="0" Start="214.451" Num="6" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="356.674" Num="7" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="0" Type="0" Start="0.007" Num="-1"/>
+      <POSITION_MARK Name="16" Type="0" Start="5.933" Num="-1"/>
+      <POSITION_MARK Name="32" Type="0" Start="11.859" Num="-1"/>
+      <POSITION_MARK Name="48" Type="0" Start="17.785" Num="-1"/>
+      <POSITION_MARK Name="64" Type="0" Start="23.711" Num="-1"/>
+      <POSITION_MARK Name="80" Type="0" Start="29.637" Num="-1"/>
+      <POSITION_MARK Name="96" Type="0" Start="35.563" Num="-1"/>
+      <POSITION_MARK Name="112" Type="0" Start="41.488" Num="-1"/>
+      <POSITION_MARK Name="128" Type="0" Start="47.414" Num="-1"/>
+      <POSITION_MARK Name="144" Type="0" Start="53.340" Num="-1"/>
+      <POSITION_MARK Name="160" Type="0" Start="59.266" Num="-1"/>
+      <POSITION_MARK Name="176" Type="0" Start="65.192" Num="-1"/>
+      <POSITION_MARK Name="192" Type="0" Start="71.118" Num="-1"/>
+      <POSITION_MARK Name="208" Type="0" Start="77.044" Num="-1"/>
+      <POSITION_MARK Name="224" Type="0" Start="82.970" Num="-1"/>
+      <POSITION_MARK Name="240" Type="0" Start="88.896" Num="-1"/>
+      <POSITION_MARK Name="256" Type="0" Start="94.822" Num="-1"/>
+      <POSITION_MARK Name="272" Type="0" Start="100.748" Num="-1"/>
+      <POSITION_MARK Name="288" Type="0" Start="106.674" Num="-1"/>
+      <POSITION_MARK Name="304" Type="0" Start="112.600" Num="-1"/>
+      <POSITION_MARK Name="320" Type="0" Start="118.526" Num="-1"/>
+      <POSITION_MARK Name="336" Type="0" Start="124.451" Num="-1"/>
+      <POSITION_MARK Name="352" Type="0" Start="130.377" Num="-1"/>
+      <POSITION_MARK Name="368" Type="0" Start="136.303" Num="-1"/>
+      <POSITION_MARK Name="384" Type="0" Start="142.229" Num="-1"/>
+      <POSITION_MARK Name="400" Type="0" Start="148.155" Num="-1"/>
+      <POSITION_MARK Name="416" Type="0" Start="154.081" Num="-1"/>
+      <POSITION_MARK Name="432" Type="0" Start="160.007" Num="-1"/>
+      <POSITION_MARK Name="448" Type="0" Start="165.933" Num="-1"/>
+      <POSITION_MARK Name="464" Type="0" Start="171.859" Num="-1"/>
+      <POSITION_MARK Name="480" Type="0" Start="177.785" Num="-1"/>
+      <POSITION_MARK Name="496" Type="0" Start="183.711" Num="-1"/>
+      <POSITION_MARK Name="512" Type="0" Start="189.637" Num="-1"/>
+      <POSITION_MARK Name="528" Type="0" Start="195.563" Num="-1"/>
+      <POSITION_MARK Name="544" Type="0" Start="201.488" Num="-1"/>
+      <POSITION_MARK Name="560" Type="0" Start="207.414" Num="-1"/>
+      <POSITION_MARK Name="576" Type="0" Start="213.340" Num="-1"/>
+      <POSITION_MARK Name="592" Type="0" Start="219.266" Num="-1"/>
+      <POSITION_MARK Name="608" Type="0" Start="225.192" Num="-1"/>
+      <POSITION_MARK Name="624" Type="0" Start="231.118" Num="-1"/>
+      <POSITION_MARK Name="640" Type="0" Start="237.044" Num="-1"/>
+      <POSITION_MARK Name="656" Type="0" Start="242.970" Num="-1"/>
+      <POSITION_MARK Name="672" Type="0" Start="248.896" Num="-1"/>
+      <POSITION_MARK Name="688" Type="0" Start="254.822" Num="-1"/>
+      <POSITION_MARK Name="704" Type="0" Start="260.748" Num="-1"/>
+      <POSITION_MARK Name="720" Type="0" Start="266.674" Num="-1"/>
+      <POSITION_MARK Name="736" Type="0" Start="272.600" Num="-1"/>
+      <POSITION_MARK Name="752" Type="0" Start="278.526" Num="-1"/>
+      <POSITION_MARK Name="768" Type="0" Start="284.451" Num="-1"/>
+      <POSITION_MARK Name="784" Type="0" Start="290.377" Num="-1"/>
+      <POSITION_MARK Name="800" Type="0" Start="296.303" Num="-1"/>
+      <POSITION_MARK Name="816" Type="0" Start="302.229" Num="-1"/>
+      <POSITION_MARK Name="832" Type="0" Start="308.155" Num="-1"/>
+      <POSITION_MARK Name="848" Type="0" Start="314.081" Num="-1"/>
+      <POSITION_MARK Name="864" Type="0" Start="320.007" Num="-1"/>
+      <POSITION_MARK Name="880" Type="0" Start="325.933" Num="-1"/>
+      <POSITION_MARK Name="896" Type="0" Start="331.859" Num="-1"/>
+      <POSITION_MARK Name="912" Type="0" Start="337.785" Num="-1"/>
+      <POSITION_MARK Name="928" Type="0" Start="343.711" Num="-1"/>
+      <POSITION_MARK Name="944" Type="0" Start="349.637" Num="-1"/>
+      <POSITION_MARK Name="960" Type="0" Start="355.563" Num="-1"/>
+      <POSITION_MARK Name="976" Type="0" Start="361.488" Num="-1"/>
+      <POSITION_MARK Name="992" Type="0" Start="367.414" Num="-1"/>
+      <POSITION_MARK Name="1008" Type="0" Start="373.340" Num="-1"/>
+      <POSITION_MARK Name="1024" Type="0" Start="379.266" Num="-1"/>
+      <POSITION_MARK Name="1040" Type="0" Start="385.192" Num="-1"/>
+      <POSITION_MARK Name="1056" Type="0" Start="391.118" Num="-1"/>
+      <POSITION_MARK Name="1072" Type="0" Start="397.044" Num="-1"/>
+      <POSITION_MARK Name="1088" Type="0" Start="402.970" Num="-1"/>
+      <POSITION_MARK Name="Loop intro" Type="4" Start="1.118" End="4.081" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="3" Name="3 MAGIE FACILI CON GLI ELASTICI / Spiegazione" Artist="" Genre="" Kind="MP3 File" Size="9151672" TotalTime="374" AverageBpm="132.70" SampleRate="44100" Comments="7A | E6 | 133" Rating="0" Location="file://localhost/D:/Dev/CrateKey/music%20test/3%20MAGIE%20FACILI%20CON%20GLI%20ELASTICI%20_%20Spiegazione.mp3" Tonality="7A" Colour="0xFFA500">
+      <TEMPO Inizio="0.320" Bpm="132.70" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="29.349" Bpm="132.20" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="58.040" Bpm="131.40" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="87.057" Bpm="131.90" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="115.963" Bpm="133.20" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="144.853" Bpm="132.30" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="173.639" Bpm="135.80" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="202.994" Bpm="133.50" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="231.850" Bpm="132.40" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="260.789" Bpm="129.70" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="289.663" Bpm="135.50" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="318.606" Bpm="129.80" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="347.640" Bpm="134.50" Metro="4/4" Battito="1"/>
+      <POSITION_MARK Name="drop" Type="0" Start="1.680" Num="0" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="build" Type="0" Start="117.430" Num="1" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="131.899" Num="2" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="build" Type="0" Start="218.711" Num="3" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="233.180" Num="4" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="build" Type="0" Start="319.992" Num="5" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="334.461" Num="6" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="0" Type="0" Start="0.320" Num="-1"/>
+      <POSITION_MARK Name="16" Type="0" Start="7.554" Num="-1"/>
+      <POSITION_MARK Name="32" Type="0" Start="14.789" Num="-1"/>
+      <POSITION_MARK Name="48" Type="0" Start="22.023" Num="-1"/>
+      <POSITION_MARK Name="64" Type="0" Start="29.257" Num="-1"/>
+      <POSITION_MARK Name="80" Type="0" Start="36.157" Num="-1"/>
+      <POSITION_MARK Name="96" Type="0" Start="43.419" Num="-1"/>
+      <POSITION_MARK Name="112" Type="0" Start="50.680" Num="-1"/>
+      <POSITION_MARK Name="128" Type="0" Start="57.942" Num="-1"/>
+      <POSITION_MARK Name="144" Type="0" Start="64.889" Num="-1"/>
+      <POSITION_MARK Name="160" Type="0" Start="72.195" Num="-1"/>
+      <POSITION_MARK Name="176" Type="0" Start="79.501" Num="-1"/>
+      <POSITION_MARK Name="192" Type="0" Start="86.807" Num="-1"/>
+      <POSITION_MARK Name="208" Type="0" Start="93.880" Num="-1"/>
+      <POSITION_MARK Name="224" Type="0" Start="101.159" Num="-1"/>
+      <POSITION_MARK Name="240" Type="0" Start="108.437" Num="-1"/>
+      <POSITION_MARK Name="256" Type="0" Start="115.715" Num="-1"/>
+      <POSITION_MARK Name="272" Type="0" Start="122.720" Num="-1"/>
+      <POSITION_MARK Name="288" Type="0" Start="129.927" Num="-1"/>
+      <POSITION_MARK Name="304" Type="0" Start="137.134" Num="-1"/>
+      <POSITION_MARK Name="320" Type="0" Start="144.341" Num="-1"/>
+      <POSITION_MARK Name="336" Type="0" Start="151.202" Num="-1"/>
+      <POSITION_MARK Name="352" Type="0" Start="158.458" Num="-1"/>
+      <POSITION_MARK Name="368" Type="0" Start="165.715" Num="-1"/>
+      <POSITION_MARK Name="384" Type="0" Start="172.971" Num="-1"/>
+      <POSITION_MARK Name="400" Type="0" Start="179.825" Num="-1"/>
+      <POSITION_MARK Name="416" Type="0" Start="186.894" Num="-1"/>
+      <POSITION_MARK Name="432" Type="0" Start="193.963" Num="-1"/>
+      <POSITION_MARK Name="448" Type="0" Start="201.032" Num="-1"/>
+      <POSITION_MARK Name="464" Type="0" Start="207.938" Num="-1"/>
+      <POSITION_MARK Name="480" Type="0" Start="215.129" Num="-1"/>
+      <POSITION_MARK Name="496" Type="0" Start="222.320" Num="-1"/>
+      <POSITION_MARK Name="512" Type="0" Start="229.511" Num="-1"/>
+      <POSITION_MARK Name="528" Type="0" Start="236.382" Num="-1"/>
+      <POSITION_MARK Name="544" Type="0" Start="243.632" Num="-1"/>
+      <POSITION_MARK Name="560" Type="0" Start="250.883" Num="-1"/>
+      <POSITION_MARK Name="576" Type="0" Start="258.134" Num="-1"/>
+      <POSITION_MARK Name="592" Type="0" Start="265.415" Num="-1"/>
+      <POSITION_MARK Name="608" Type="0" Start="272.817" Num="-1"/>
+      <POSITION_MARK Name="624" Type="0" Start="280.218" Num="-1"/>
+      <POSITION_MARK Name="640" Type="0" Start="287.620" Num="-1"/>
+      <POSITION_MARK Name="656" Type="0" Start="294.534" Num="-1"/>
+      <POSITION_MARK Name="672" Type="0" Start="301.619" Num="-1"/>
+      <POSITION_MARK Name="688" Type="0" Start="308.704" Num="-1"/>
+      <POSITION_MARK Name="704" Type="0" Start="315.788" Num="-1"/>
+      <POSITION_MARK Name="720" Type="0" Start="322.766" Num="-1"/>
+      <POSITION_MARK Name="736" Type="0" Start="330.162" Num="-1"/>
+      <POSITION_MARK Name="752" Type="0" Start="337.558" Num="-1"/>
+      <POSITION_MARK Name="768" Type="0" Start="344.954" Num="-1"/>
+      <POSITION_MARK Name="784" Type="0" Start="352.101" Num="-1"/>
+      <POSITION_MARK Name="800" Type="0" Start="359.239" Num="-1"/>
+      <POSITION_MARK Name="816" Type="0" Start="366.376" Num="-1"/>
+      <POSITION_MARK Name="832" Type="0" Start="373.514" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="4" Name="AL3A -RHYTMIK TRIBE" Artist="" Genre="#TRIBE #TEKNO" Kind="MP3 File" Size="8665279" TotalTime="354" AverageBpm="168.00" SampleRate="44100" Comments="8A | E8 | 168" Rating="0" Location="file://localhost/D:/Dev/CrateKey/music%20test/AL3A%20-RHYTMIK%20TRIBE.mp3" Tonality="8A" Colour="0xFF0000">
+      <TEMPO Inizio="0.324" Bpm="168.00" Metro="4/4" Battito="2"/>
+      <POSITION_MARK Name="intro" Type="0" Start="1.396" Num="0" Red="40" Green="120" Blue="255"/>
+      <POSITION_MARK Name="drop" Type="0" Start="12.825" Num="1" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="35.682" Num="2" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="92.825" Num="3" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="149.967" Num="4" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="172.825" Num="5" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="218.539" Num="6" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="252.825" Num="7" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="0" Type="0" Start="0.324" Num="-1"/>
+      <POSITION_MARK Name="16" Type="0" Start="6.038" Num="-1"/>
+      <POSITION_MARK Name="32" Type="0" Start="11.753" Num="-1"/>
+      <POSITION_MARK Name="48" Type="0" Start="17.467" Num="-1"/>
+      <POSITION_MARK Name="64" Type="0" Start="23.181" Num="-1"/>
+      <POSITION_MARK Name="80" Type="0" Start="28.895" Num="-1"/>
+      <POSITION_MARK Name="96" Type="0" Start="34.610" Num="-1"/>
+      <POSITION_MARK Name="112" Type="0" Start="40.324" Num="-1"/>
+      <POSITION_MARK Name="128" Type="0" Start="46.038" Num="-1"/>
+      <POSITION_MARK Name="144" Type="0" Start="51.753" Num="-1"/>
+      <POSITION_MARK Name="160" Type="0" Start="57.467" Num="-1"/>
+      <POSITION_MARK Name="176" Type="0" Start="63.181" Num="-1"/>
+      <POSITION_MARK Name="192" Type="0" Start="68.895" Num="-1"/>
+      <POSITION_MARK Name="208" Type="0" Start="74.610" Num="-1"/>
+      <POSITION_MARK Name="224" Type="0" Start="80.324" Num="-1"/>
+      <POSITION_MARK Name="240" Type="0" Start="86.038" Num="-1"/>
+      <POSITION_MARK Name="256" Type="0" Start="91.753" Num="-1"/>
+      <POSITION_MARK Name="272" Type="0" Start="97.467" Num="-1"/>
+      <POSITION_MARK Name="288" Type="0" Start="103.181" Num="-1"/>
+      <POSITION_MARK Name="304" Type="0" Start="108.895" Num="-1"/>
+      <POSITION_MARK Name="320" Type="0" Start="114.610" Num="-1"/>
+      <POSITION_MARK Name="336" Type="0" Start="120.324" Num="-1"/>
+      <POSITION_MARK Name="352" Type="0" Start="126.038" Num="-1"/>
+      <POSITION_MARK Name="368" Type="0" Start="131.753" Num="-1"/>
+      <POSITION_MARK Name="384" Type="0" Start="137.467" Num="-1"/>
+      <POSITION_MARK Name="400" Type="0" Start="143.181" Num="-1"/>
+      <POSITION_MARK Name="416" Type="0" Start="148.895" Num="-1"/>
+      <POSITION_MARK Name="432" Type="0" Start="154.610" Num="-1"/>
+      <POSITION_MARK Name="448" Type="0" Start="160.324" Num="-1"/>
+      <POSITION_MARK Name="464" Type="0" Start="166.038" Num="-1"/>
+      <POSITION_MARK Name="480" Type="0" Start="171.753" Num="-1"/>
+      <POSITION_MARK Name="496" Type="0" Start="177.467" Num="-1"/>
+      <POSITION_MARK Name="512" Type="0" Start="183.181" Num="-1"/>
+      <POSITION_MARK Name="528" Type="0" Start="188.895" Num="-1"/>
+      <POSITION_MARK Name="544" Type="0" Start="194.610" Num="-1"/>
+      <POSITION_MARK Name="560" Type="0" Start="200.324" Num="-1"/>
+      <POSITION_MARK Name="576" Type="0" Start="206.038" Num="-1"/>
+      <POSITION_MARK Name="592" Type="0" Start="211.753" Num="-1"/>
+      <POSITION_MARK Name="608" Type="0" Start="217.467" Num="-1"/>
+      <POSITION_MARK Name="624" Type="0" Start="223.181" Num="-1"/>
+      <POSITION_MARK Name="640" Type="0" Start="228.895" Num="-1"/>
+      <POSITION_MARK Name="656" Type="0" Start="234.610" Num="-1"/>
+      <POSITION_MARK Name="672" Type="0" Start="240.324" Num="-1"/>
+      <POSITION_MARK Name="688" Type="0" Start="246.038" Num="-1"/>
+      <POSITION_MARK Name="704" Type="0" Start="251.753" Num="-1"/>
+      <POSITION_MARK Name="720" Type="0" Start="257.467" Num="-1"/>
+      <POSITION_MARK Name="736" Type="0" Start="263.181" Num="-1"/>
+      <POSITION_MARK Name="752" Type="0" Start="268.895" Num="-1"/>
+      <POSITION_MARK Name="768" Type="0" Start="274.610" Num="-1"/>
+      <POSITION_MARK Name="784" Type="0" Start="280.324" Num="-1"/>
+      <POSITION_MARK Name="800" Type="0" Start="286.038" Num="-1"/>
+      <POSITION_MARK Name="816" Type="0" Start="291.753" Num="-1"/>
+      <POSITION_MARK Name="832" Type="0" Start="297.467" Num="-1"/>
+      <POSITION_MARK Name="848" Type="0" Start="303.181" Num="-1"/>
+      <POSITION_MARK Name="864" Type="0" Start="308.895" Num="-1"/>
+      <POSITION_MARK Name="880" Type="0" Start="314.610" Num="-1"/>
+      <POSITION_MARK Name="896" Type="0" Start="320.324" Num="-1"/>
+      <POSITION_MARK Name="912" Type="0" Start="326.038" Num="-1"/>
+      <POSITION_MARK Name="928" Type="0" Start="331.753" Num="-1"/>
+      <POSITION_MARK Name="944" Type="0" Start="337.467" Num="-1"/>
+      <POSITION_MARK Name="960" Type="0" Start="343.181" Num="-1"/>
+      <POSITION_MARK Name="976" Type="0" Start="348.895" Num="-1"/>
+      <POSITION_MARK Name="Loop intro" Type="4" Start="1.396" End="4.253" Num="-1"/>
+      <POSITION_MARK Name="Loop outro" Type="4" Start="332.825" End="335.682" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="5" Name="Acroasis 2.0" Artist="Hesed" Genre="" Kind="MP3 File" Size="16943686" TotalTime="701" AverageBpm="90.00" SampleRate="44100" Comments="8B | E8 | 90" Rating="0" Location="file://localhost/D:/Dev/CrateKey/music%20test/Acroasis%202.0.mp3" Tonality="8B" Colour="0xFF0000">
+      <TEMPO Inizio="0.027" Bpm="90.00" Metro="4/4" Battito="2"/>
+      <POSITION_MARK Name="drop" Type="0" Start="2.027" Num="0" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="breakdown" Type="0" Start="87.360" Num="1" Red="40" Green="200" Blue="80"/>
+      <POSITION_MARK Name="drop" Type="0" Start="130.027" Num="2" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="172.694" Num="3" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="279.360" Num="4" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="450.027" Num="5" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="514.027" Num="6" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="642.027" Num="7" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="0" Type="0" Start="0.027" Num="-1"/>
+      <POSITION_MARK Name="16" Type="0" Start="10.694" Num="-1"/>
+      <POSITION_MARK Name="32" Type="0" Start="21.360" Num="-1"/>
+      <POSITION_MARK Name="48" Type="0" Start="32.027" Num="-1"/>
+      <POSITION_MARK Name="64" Type="0" Start="42.694" Num="-1"/>
+      <POSITION_MARK Name="80" Type="0" Start="53.360" Num="-1"/>
+      <POSITION_MARK Name="96" Type="0" Start="64.027" Num="-1"/>
+      <POSITION_MARK Name="112" Type="0" Start="74.694" Num="-1"/>
+      <POSITION_MARK Name="128" Type="0" Start="85.360" Num="-1"/>
+      <POSITION_MARK Name="144" Type="0" Start="96.027" Num="-1"/>
+      <POSITION_MARK Name="160" Type="0" Start="106.694" Num="-1"/>
+      <POSITION_MARK Name="176" Type="0" Start="117.360" Num="-1"/>
+      <POSITION_MARK Name="192" Type="0" Start="128.027" Num="-1"/>
+      <POSITION_MARK Name="208" Type="0" Start="138.694" Num="-1"/>
+      <POSITION_MARK Name="224" Type="0" Start="149.360" Num="-1"/>
+      <POSITION_MARK Name="240" Type="0" Start="160.027" Num="-1"/>
+      <POSITION_MARK Name="256" Type="0" Start="170.694" Num="-1"/>
+      <POSITION_MARK Name="272" Type="0" Start="181.360" Num="-1"/>
+      <POSITION_MARK Name="288" Type="0" Start="192.027" Num="-1"/>
+      <POSITION_MARK Name="304" Type="0" Start="202.694" Num="-1"/>
+      <POSITION_MARK Name="320" Type="0" Start="213.360" Num="-1"/>
+      <POSITION_MARK Name="336" Type="0" Start="224.027" Num="-1"/>
+      <POSITION_MARK Name="352" Type="0" Start="234.694" Num="-1"/>
+      <POSITION_MARK Name="368" Type="0" Start="245.360" Num="-1"/>
+      <POSITION_MARK Name="384" Type="0" Start="256.027" Num="-1"/>
+      <POSITION_MARK Name="400" Type="0" Start="266.694" Num="-1"/>
+      <POSITION_MARK Name="416" Type="0" Start="277.360" Num="-1"/>
+      <POSITION_MARK Name="432" Type="0" Start="288.027" Num="-1"/>
+      <POSITION_MARK Name="448" Type="0" Start="298.694" Num="-1"/>
+      <POSITION_MARK Name="464" Type="0" Start="309.360" Num="-1"/>
+      <POSITION_MARK Name="480" Type="0" Start="320.027" Num="-1"/>
+      <POSITION_MARK Name="496" Type="0" Start="330.694" Num="-1"/>
+      <POSITION_MARK Name="512" Type="0" Start="341.360" Num="-1"/>
+      <POSITION_MARK Name="528" Type="0" Start="352.027" Num="-1"/>
+      <POSITION_MARK Name="544" Type="0" Start="362.694" Num="-1"/>
+      <POSITION_MARK Name="560" Type="0" Start="373.360" Num="-1"/>
+      <POSITION_MARK Name="576" Type="0" Start="384.027" Num="-1"/>
+      <POSITION_MARK Name="592" Type="0" Start="394.694" Num="-1"/>
+      <POSITION_MARK Name="608" Type="0" Start="405.360" Num="-1"/>
+      <POSITION_MARK Name="624" Type="0" Start="416.027" Num="-1"/>
+      <POSITION_MARK Name="640" Type="0" Start="426.694" Num="-1"/>
+      <POSITION_MARK Name="656" Type="0" Start="437.360" Num="-1"/>
+      <POSITION_MARK Name="672" Type="0" Start="448.027" Num="-1"/>
+      <POSITION_MARK Name="688" Type="0" Start="458.694" Num="-1"/>
+      <POSITION_MARK Name="704" Type="0" Start="469.360" Num="-1"/>
+      <POSITION_MARK Name="720" Type="0" Start="480.027" Num="-1"/>
+      <POSITION_MARK Name="736" Type="0" Start="490.694" Num="-1"/>
+      <POSITION_MARK Name="752" Type="0" Start="501.360" Num="-1"/>
+      <POSITION_MARK Name="768" Type="0" Start="512.027" Num="-1"/>
+      <POSITION_MARK Name="784" Type="0" Start="522.694" Num="-1"/>
+      <POSITION_MARK Name="800" Type="0" Start="533.360" Num="-1"/>
+      <POSITION_MARK Name="816" Type="0" Start="544.027" Num="-1"/>
+      <POSITION_MARK Name="832" Type="0" Start="554.694" Num="-1"/>
+      <POSITION_MARK Name="848" Type="0" Start="565.360" Num="-1"/>
+      <POSITION_MARK Name="864" Type="0" Start="576.027" Num="-1"/>
+      <POSITION_MARK Name="880" Type="0" Start="586.694" Num="-1"/>
+      <POSITION_MARK Name="896" Type="0" Start="597.360" Num="-1"/>
+      <POSITION_MARK Name="912" Type="0" Start="608.027" Num="-1"/>
+      <POSITION_MARK Name="928" Type="0" Start="618.694" Num="-1"/>
+      <POSITION_MARK Name="944" Type="0" Start="629.360" Num="-1"/>
+      <POSITION_MARK Name="960" Type="0" Start="640.027" Num="-1"/>
+      <POSITION_MARK Name="976" Type="0" Start="650.694" Num="-1"/>
+      <POSITION_MARK Name="992" Type="0" Start="661.360" Num="-1"/>
+      <POSITION_MARK Name="1008" Type="0" Start="672.027" Num="-1"/>
+      <POSITION_MARK Name="1024" Type="0" Start="682.694" Num="-1"/>
+      <POSITION_MARK Name="1040" Type="0" Start="693.360" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="6" Name="Aïwax ‎(Infrabass)" Artist="Ultime fusion" Genre="" Kind="MP3 File" Size="8233205" TotalTime="339" AverageBpm="179.70" SampleRate="44100" Comments="4B | E7 | 180" Rating="0" Location="file://localhost/D:/Dev/CrateKey/music%20test/Ai%CC%88wax%20%E2%80%8E(Infrabass).mp3" Tonality="4B" Colour="0xFFA500">
+      <TEMPO Inizio="0.164" Bpm="179.70" Metro="4/4" Battito="1"/>
+      <POSITION_MARK Name="drop" Type="0" Start="0.164" Num="0" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="build" Type="0" Start="53.586" Num="1" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="64.271" Num="2" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="breakdown" Type="0" Start="128.378" Num="3" Red="40" Green="200" Blue="80"/>
+      <POSITION_MARK Name="build" Type="0" Start="139.062" Num="4" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="149.747" Num="5" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="203.169" Num="6" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="256.591" Num="7" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="0" Type="0" Start="0.164" Num="-1"/>
+      <POSITION_MARK Name="16" Type="0" Start="5.506" Num="-1"/>
+      <POSITION_MARK Name="32" Type="0" Start="10.848" Num="-1"/>
+      <POSITION_MARK Name="48" Type="0" Start="16.191" Num="-1"/>
+      <POSITION_MARK Name="64" Type="0" Start="21.533" Num="-1"/>
+      <POSITION_MARK Name="80" Type="0" Start="26.875" Num="-1"/>
+      <POSITION_MARK Name="96" Type="0" Start="32.217" Num="-1"/>
+      <POSITION_MARK Name="112" Type="0" Start="37.560" Num="-1"/>
+      <POSITION_MARK Name="128" Type="0" Start="42.902" Num="-1"/>
+      <POSITION_MARK Name="144" Type="0" Start="48.244" Num="-1"/>
+      <POSITION_MARK Name="160" Type="0" Start="53.586" Num="-1"/>
+      <POSITION_MARK Name="176" Type="0" Start="58.929" Num="-1"/>
+      <POSITION_MARK Name="192" Type="0" Start="64.271" Num="-1"/>
+      <POSITION_MARK Name="208" Type="0" Start="69.613" Num="-1"/>
+      <POSITION_MARK Name="224" Type="0" Start="74.955" Num="-1"/>
+      <POSITION_MARK Name="240" Type="0" Start="80.298" Num="-1"/>
+      <POSITION_MARK Name="256" Type="0" Start="85.640" Num="-1"/>
+      <POSITION_MARK Name="272" Type="0" Start="90.982" Num="-1"/>
+      <POSITION_MARK Name="288" Type="0" Start="96.324" Num="-1"/>
+      <POSITION_MARK Name="304" Type="0" Start="101.667" Num="-1"/>
+      <POSITION_MARK Name="320" Type="0" Start="107.009" Num="-1"/>
+      <POSITION_MARK Name="336" Type="0" Start="112.351" Num="-1"/>
+      <POSITION_MARK Name="352" Type="0" Start="117.693" Num="-1"/>
+      <POSITION_MARK Name="368" Type="0" Start="123.035" Num="-1"/>
+      <POSITION_MARK Name="384" Type="0" Start="128.378" Num="-1"/>
+      <POSITION_MARK Name="400" Type="0" Start="133.720" Num="-1"/>
+      <POSITION_MARK Name="416" Type="0" Start="139.062" Num="-1"/>
+      <POSITION_MARK Name="432" Type="0" Start="144.404" Num="-1"/>
+      <POSITION_MARK Name="448" Type="0" Start="149.747" Num="-1"/>
+      <POSITION_MARK Name="464" Type="0" Start="155.089" Num="-1"/>
+      <POSITION_MARK Name="480" Type="0" Start="160.431" Num="-1"/>
+      <POSITION_MARK Name="496" Type="0" Start="165.773" Num="-1"/>
+      <POSITION_MARK Name="512" Type="0" Start="171.116" Num="-1"/>
+      <POSITION_MARK Name="528" Type="0" Start="176.458" Num="-1"/>
+      <POSITION_MARK Name="544" Type="0" Start="181.800" Num="-1"/>
+      <POSITION_MARK Name="560" Type="0" Start="187.142" Num="-1"/>
+      <POSITION_MARK Name="576" Type="0" Start="192.485" Num="-1"/>
+      <POSITION_MARK Name="592" Type="0" Start="197.827" Num="-1"/>
+      <POSITION_MARK Name="608" Type="0" Start="203.169" Num="-1"/>
+      <POSITION_MARK Name="624" Type="0" Start="208.511" Num="-1"/>
+      <POSITION_MARK Name="640" Type="0" Start="213.853" Num="-1"/>
+      <POSITION_MARK Name="656" Type="0" Start="219.196" Num="-1"/>
+      <POSITION_MARK Name="672" Type="0" Start="224.538" Num="-1"/>
+      <POSITION_MARK Name="688" Type="0" Start="229.880" Num="-1"/>
+      <POSITION_MARK Name="704" Type="0" Start="235.222" Num="-1"/>
+      <POSITION_MARK Name="720" Type="0" Start="240.565" Num="-1"/>
+      <POSITION_MARK Name="736" Type="0" Start="245.907" Num="-1"/>
+      <POSITION_MARK Name="752" Type="0" Start="251.249" Num="-1"/>
+      <POSITION_MARK Name="768" Type="0" Start="256.591" Num="-1"/>
+      <POSITION_MARK Name="784" Type="0" Start="261.934" Num="-1"/>
+      <POSITION_MARK Name="800" Type="0" Start="267.276" Num="-1"/>
+      <POSITION_MARK Name="816" Type="0" Start="272.618" Num="-1"/>
+      <POSITION_MARK Name="832" Type="0" Start="277.960" Num="-1"/>
+      <POSITION_MARK Name="848" Type="0" Start="283.303" Num="-1"/>
+      <POSITION_MARK Name="864" Type="0" Start="288.645" Num="-1"/>
+      <POSITION_MARK Name="880" Type="0" Start="293.987" Num="-1"/>
+      <POSITION_MARK Name="896" Type="0" Start="299.329" Num="-1"/>
+      <POSITION_MARK Name="912" Type="0" Start="304.672" Num="-1"/>
+      <POSITION_MARK Name="928" Type="0" Start="310.014" Num="-1"/>
+      <POSITION_MARK Name="944" Type="0" Start="315.356" Num="-1"/>
+      <POSITION_MARK Name="960" Type="0" Start="320.698" Num="-1"/>
+      <POSITION_MARK Name="976" Type="0" Start="326.040" Num="-1"/>
+      <POSITION_MARK Name="992" Type="0" Start="331.383" Num="-1"/>
+      <POSITION_MARK Name="1008" Type="0" Start="336.725" Num="-1"/>
+      <POSITION_MARK Name="Loop outro" Type="4" Start="310.014" End="312.685" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="7" Name="Alexer &amp; Bwart" Artist="Beyond Comfort (Mental Tribe) | Free Tekno | Son de Teuf" Genre="" Kind="MP3 File" Size="14085910" TotalTime="581" AverageBpm="165.00" SampleRate="44100" Comments="8B | E8 | 165" Rating="0" Location="file://localhost/D:/Dev/CrateKey/music%20test/Alexer%20%26%20Bwart.mp3" Tonality="8B" Colour="0xFF0000">
+      <TEMPO Inizio="0.037" Bpm="165.00" Metro="4/4" Battito="3"/>
+      <POSITION_MARK Name="intro" Type="0" Start="0.765" Num="0" Red="40" Green="120" Blue="255"/>
+      <POSITION_MARK Name="drop" Type="0" Start="12.401" Num="1" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="build" Type="0" Start="70.583" Num="2" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="82.220" Num="3" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="build" Type="0" Start="349.856" Num="4" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="361.492" Num="5" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="outro" Type="0" Start="501.129" Num="6" Red="160" Green="60" Blue="220"/>
+      <POSITION_MARK Name="0" Type="0" Start="0.037" Num="-1"/>
+      <POSITION_MARK Name="16" Type="0" Start="5.855" Num="-1"/>
+      <POSITION_MARK Name="32" Type="0" Start="11.673" Num="-1"/>
+      <POSITION_MARK Name="48" Type="0" Start="17.492" Num="-1"/>
+      <POSITION_MARK Name="64" Type="0" Start="23.310" Num="-1"/>
+      <POSITION_MARK Name="80" Type="0" Start="29.128" Num="-1"/>
+      <POSITION_MARK Name="96" Type="0" Start="34.946" Num="-1"/>
+      <POSITION_MARK Name="112" Type="0" Start="40.764" Num="-1"/>
+      <POSITION_MARK Name="128" Type="0" Start="46.582" Num="-1"/>
+      <POSITION_MARK Name="144" Type="0" Start="52.401" Num="-1"/>
+      <POSITION_MARK Name="160" Type="0" Start="58.219" Num="-1"/>
+      <POSITION_MARK Name="176" Type="0" Start="64.037" Num="-1"/>
+      <POSITION_MARK Name="192" Type="0" Start="69.855" Num="-1"/>
+      <POSITION_MARK Name="208" Type="0" Start="75.673" Num="-1"/>
+      <POSITION_MARK Name="224" Type="0" Start="81.492" Num="-1"/>
+      <POSITION_MARK Name="240" Type="0" Start="87.310" Num="-1"/>
+      <POSITION_MARK Name="256" Type="0" Start="93.128" Num="-1"/>
+      <POSITION_MARK Name="272" Type="0" Start="98.946" Num="-1"/>
+      <POSITION_MARK Name="288" Type="0" Start="104.764" Num="-1"/>
+      <POSITION_MARK Name="304" Type="0" Start="110.582" Num="-1"/>
+      <POSITION_MARK Name="320" Type="0" Start="116.401" Num="-1"/>
+      <POSITION_MARK Name="336" Type="0" Start="122.219" Num="-1"/>
+      <POSITION_MARK Name="352" Type="0" Start="128.037" Num="-1"/>
+      <POSITION_MARK Name="368" Type="0" Start="133.855" Num="-1"/>
+      <POSITION_MARK Name="384" Type="0" Start="139.673" Num="-1"/>
+      <POSITION_MARK Name="400" Type="0" Start="145.492" Num="-1"/>
+      <POSITION_MARK Name="416" Type="0" Start="151.310" Num="-1"/>
+      <POSITION_MARK Name="432" Type="0" Start="157.128" Num="-1"/>
+      <POSITION_MARK Name="448" Type="0" Start="162.946" Num="-1"/>
+      <POSITION_MARK Name="464" Type="0" Start="168.764" Num="-1"/>
+      <POSITION_MARK Name="480" Type="0" Start="174.582" Num="-1"/>
+      <POSITION_MARK Name="496" Type="0" Start="180.401" Num="-1"/>
+      <POSITION_MARK Name="512" Type="0" Start="186.219" Num="-1"/>
+      <POSITION_MARK Name="528" Type="0" Start="192.037" Num="-1"/>
+      <POSITION_MARK Name="544" Type="0" Start="197.855" Num="-1"/>
+      <POSITION_MARK Name="560" Type="0" Start="203.673" Num="-1"/>
+      <POSITION_MARK Name="576" Type="0" Start="209.492" Num="-1"/>
+      <POSITION_MARK Name="592" Type="0" Start="215.310" Num="-1"/>
+      <POSITION_MARK Name="608" Type="0" Start="221.128" Num="-1"/>
+      <POSITION_MARK Name="624" Type="0" Start="226.946" Num="-1"/>
+      <POSITION_MARK Name="640" Type="0" Start="232.764" Num="-1"/>
+      <POSITION_MARK Name="656" Type="0" Start="238.582" Num="-1"/>
+      <POSITION_MARK Name="672" Type="0" Start="244.401" Num="-1"/>
+      <POSITION_MARK Name="688" Type="0" Start="250.219" Num="-1"/>
+      <POSITION_MARK Name="704" Type="0" Start="256.037" Num="-1"/>
+      <POSITION_MARK Name="720" Type="0" Start="261.855" Num="-1"/>
+      <POSITION_MARK Name="736" Type="0" Start="267.673" Num="-1"/>
+      <POSITION_MARK Name="752" Type="0" Start="273.492" Num="-1"/>
+      <POSITION_MARK Name="768" Type="0" Start="279.310" Num="-1"/>
+      <POSITION_MARK Name="784" Type="0" Start="285.128" Num="-1"/>
+      <POSITION_MARK Name="800" Type="0" Start="290.946" Num="-1"/>
+      <POSITION_MARK Name="816" Type="0" Start="296.764" Num="-1"/>
+      <POSITION_MARK Name="832" Type="0" Start="302.582" Num="-1"/>
+      <POSITION_MARK Name="848" Type="0" Start="308.401" Num="-1"/>
+      <POSITION_MARK Name="864" Type="0" Start="314.219" Num="-1"/>
+      <POSITION_MARK Name="880" Type="0" Start="320.037" Num="-1"/>
+      <POSITION_MARK Name="896" Type="0" Start="325.855" Num="-1"/>
+      <POSITION_MARK Name="912" Type="0" Start="331.673" Num="-1"/>
+      <POSITION_MARK Name="928" Type="0" Start="337.492" Num="-1"/>
+      <POSITION_MARK Name="944" Type="0" Start="343.310" Num="-1"/>
+      <POSITION_MARK Name="960" Type="0" Start="349.128" Num="-1"/>
+      <POSITION_MARK Name="976" Type="0" Start="354.946" Num="-1"/>
+      <POSITION_MARK Name="992" Type="0" Start="360.764" Num="-1"/>
+      <POSITION_MARK Name="1008" Type="0" Start="366.582" Num="-1"/>
+      <POSITION_MARK Name="1024" Type="0" Start="372.401" Num="-1"/>
+      <POSITION_MARK Name="1040" Type="0" Start="378.219" Num="-1"/>
+      <POSITION_MARK Name="1056" Type="0" Start="384.037" Num="-1"/>
+      <POSITION_MARK Name="1072" Type="0" Start="389.855" Num="-1"/>
+      <POSITION_MARK Name="1088" Type="0" Start="395.673" Num="-1"/>
+      <POSITION_MARK Name="1104" Type="0" Start="401.492" Num="-1"/>
+      <POSITION_MARK Name="1120" Type="0" Start="407.310" Num="-1"/>
+      <POSITION_MARK Name="1136" Type="0" Start="413.128" Num="-1"/>
+      <POSITION_MARK Name="1152" Type="0" Start="418.946" Num="-1"/>
+      <POSITION_MARK Name="1168" Type="0" Start="424.764" Num="-1"/>
+      <POSITION_MARK Name="1184" Type="0" Start="430.582" Num="-1"/>
+      <POSITION_MARK Name="1200" Type="0" Start="436.401" Num="-1"/>
+      <POSITION_MARK Name="1216" Type="0" Start="442.219" Num="-1"/>
+      <POSITION_MARK Name="1232" Type="0" Start="448.037" Num="-1"/>
+      <POSITION_MARK Name="1248" Type="0" Start="453.855" Num="-1"/>
+      <POSITION_MARK Name="1264" Type="0" Start="459.673" Num="-1"/>
+      <POSITION_MARK Name="1280" Type="0" Start="465.492" Num="-1"/>
+      <POSITION_MARK Name="1296" Type="0" Start="471.310" Num="-1"/>
+      <POSITION_MARK Name="1312" Type="0" Start="477.128" Num="-1"/>
+      <POSITION_MARK Name="1328" Type="0" Start="482.946" Num="-1"/>
+      <POSITION_MARK Name="1344" Type="0" Start="488.764" Num="-1"/>
+      <POSITION_MARK Name="1360" Type="0" Start="494.582" Num="-1"/>
+      <POSITION_MARK Name="1376" Type="0" Start="500.401" Num="-1"/>
+      <POSITION_MARK Name="1392" Type="0" Start="506.219" Num="-1"/>
+      <POSITION_MARK Name="1408" Type="0" Start="512.037" Num="-1"/>
+      <POSITION_MARK Name="1424" Type="0" Start="517.855" Num="-1"/>
+      <POSITION_MARK Name="1440" Type="0" Start="523.673" Num="-1"/>
+      <POSITION_MARK Name="1456" Type="0" Start="529.492" Num="-1"/>
+      <POSITION_MARK Name="1472" Type="0" Start="535.310" Num="-1"/>
+      <POSITION_MARK Name="1488" Type="0" Start="541.128" Num="-1"/>
+      <POSITION_MARK Name="1504" Type="0" Start="546.946" Num="-1"/>
+      <POSITION_MARK Name="1520" Type="0" Start="552.764" Num="-1"/>
+      <POSITION_MARK Name="1536" Type="0" Start="558.582" Num="-1"/>
+      <POSITION_MARK Name="1552" Type="0" Start="564.401" Num="-1"/>
+      <POSITION_MARK Name="1568" Type="0" Start="570.219" Num="-1"/>
+      <POSITION_MARK Name="1584" Type="0" Start="576.037" Num="-1"/>
+      <POSITION_MARK Name="Loop intro" Type="4" Start="0.765" End="3.674" Num="-1"/>
+      <POSITION_MARK Name="Loop outro" Type="4" Start="501.129" End="504.038" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="8" Name="Alexer" Artist="Neon Bushido | Tekno Tribe" Genre="" Kind="MP3 File" Size="8029208" TotalTime="330" AverageBpm="166.30" SampleRate="44100" Comments="7B | E8 | 166" Rating="0" Location="file://localhost/D:/Dev/CrateKey/music%20test/Alexer.mp3" Tonality="7B" Colour="0xFF0000">
+      <TEMPO Inizio="0.291" Bpm="161.70" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="23.462" Bpm="161.20" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="161.767" Bpm="170.60" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="185.018" Bpm="163.90" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="207.973" Bpm="170.00" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="231.105" Bpm="161.50" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="254.341" Bpm="170.00" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="277.306" Bpm="161.30" Metro="4/4" Battito="1"/>
+      <TEMPO Inizio="300.480" Bpm="169.40" Metro="4/4" Battito="1"/>
+      <POSITION_MARK Name="intro" Type="0" Start="0.259" Num="0" Red="40" Green="120" Blue="255"/>
+      <POSITION_MARK Name="drop" Type="0" Start="34.895" Num="1" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="breakdown" Type="0" Start="173.440" Num="2" Red="40" Green="200" Blue="80"/>
+      <POSITION_MARK Name="build" Type="0" Start="208.076" Num="3" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="219.622" Num="4" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="build" Type="0" Start="277.349" Num="5" Red="255" Green="220" Blue="0"/>
+      <POSITION_MARK Name="drop" Type="0" Start="288.894" Num="6" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="0" Type="0" Start="0.291" Num="-1"/>
+      <POSITION_MARK Name="16" Type="0" Start="6.228" Num="-1"/>
+      <POSITION_MARK Name="32" Type="0" Start="12.165" Num="-1"/>
+      <POSITION_MARK Name="48" Type="0" Start="18.102" Num="-1"/>
+      <POSITION_MARK Name="64" Type="0" Start="23.834" Num="-1"/>
+      <POSITION_MARK Name="80" Type="0" Start="29.790" Num="-1"/>
+      <POSITION_MARK Name="96" Type="0" Start="35.745" Num="-1"/>
+      <POSITION_MARK Name="112" Type="0" Start="41.700" Num="-1"/>
+      <POSITION_MARK Name="128" Type="0" Start="47.656" Num="-1"/>
+      <POSITION_MARK Name="144" Type="0" Start="53.611" Num="-1"/>
+      <POSITION_MARK Name="160" Type="0" Start="59.566" Num="-1"/>
+      <POSITION_MARK Name="176" Type="0" Start="65.522" Num="-1"/>
+      <POSITION_MARK Name="192" Type="0" Start="71.477" Num="-1"/>
+      <POSITION_MARK Name="208" Type="0" Start="77.432" Num="-1"/>
+      <POSITION_MARK Name="224" Type="0" Start="83.388" Num="-1"/>
+      <POSITION_MARK Name="240" Type="0" Start="89.343" Num="-1"/>
+      <POSITION_MARK Name="256" Type="0" Start="95.298" Num="-1"/>
+      <POSITION_MARK Name="272" Type="0" Start="101.254" Num="-1"/>
+      <POSITION_MARK Name="288" Type="0" Start="107.209" Num="-1"/>
+      <POSITION_MARK Name="304" Type="0" Start="113.164" Num="-1"/>
+      <POSITION_MARK Name="320" Type="0" Start="119.120" Num="-1"/>
+      <POSITION_MARK Name="336" Type="0" Start="125.075" Num="-1"/>
+      <POSITION_MARK Name="352" Type="0" Start="131.030" Num="-1"/>
+      <POSITION_MARK Name="368" Type="0" Start="136.986" Num="-1"/>
+      <POSITION_MARK Name="384" Type="0" Start="142.941" Num="-1"/>
+      <POSITION_MARK Name="400" Type="0" Start="148.896" Num="-1"/>
+      <POSITION_MARK Name="416" Type="0" Start="154.852" Num="-1"/>
+      <POSITION_MARK Name="432" Type="0" Start="160.807" Num="-1"/>
+      <POSITION_MARK Name="448" Type="0" Start="166.339" Num="-1"/>
+      <POSITION_MARK Name="464" Type="0" Start="171.966" Num="-1"/>
+      <POSITION_MARK Name="480" Type="0" Start="177.593" Num="-1"/>
+      <POSITION_MARK Name="496" Type="0" Start="183.221" Num="-1"/>
+      <POSITION_MARK Name="512" Type="0" Start="188.679" Num="-1"/>
+      <POSITION_MARK Name="528" Type="0" Start="194.536" Num="-1"/>
+      <POSITION_MARK Name="544" Type="0" Start="200.393" Num="-1"/>
+      <POSITION_MARK Name="560" Type="0" Start="206.250" Num="-1"/>
+      <POSITION_MARK Name="576" Type="0" Start="211.855" Num="-1"/>
+      <POSITION_MARK Name="592" Type="0" Start="217.502" Num="-1"/>
+      <POSITION_MARK Name="608" Type="0" Start="223.149" Num="-1"/>
+      <POSITION_MARK Name="624" Type="0" Start="228.797" Num="-1"/>
+      <POSITION_MARK Name="640" Type="0" Start="234.449" Num="-1"/>
+      <POSITION_MARK Name="656" Type="0" Start="240.393" Num="-1"/>
+      <POSITION_MARK Name="672" Type="0" Start="246.337" Num="-1"/>
+      <POSITION_MARK Name="688" Type="0" Start="252.281" Num="-1"/>
+      <POSITION_MARK Name="704" Type="0" Start="257.870" Num="-1"/>
+      <POSITION_MARK Name="720" Type="0" Start="263.517" Num="-1"/>
+      <POSITION_MARK Name="736" Type="0" Start="269.165" Num="-1"/>
+      <POSITION_MARK Name="752" Type="0" Start="274.812" Num="-1"/>
+      <POSITION_MARK Name="768" Type="0" Start="280.282" Num="-1"/>
+      <POSITION_MARK Name="784" Type="0" Start="286.233" Num="-1"/>
+      <POSITION_MARK Name="800" Type="0" Start="292.185" Num="-1"/>
+      <POSITION_MARK Name="816" Type="0" Start="298.137" Num="-1"/>
+      <POSITION_MARK Name="832" Type="0" Start="303.668" Num="-1"/>
+      <POSITION_MARK Name="848" Type="0" Start="309.335" Num="-1"/>
+      <POSITION_MARK Name="864" Type="0" Start="315.002" Num="-1"/>
+      <POSITION_MARK Name="880" Type="0" Start="320.669" Num="-1"/>
+      <POSITION_MARK Name="896" Type="0" Start="326.336" Num="-1"/>
+      <POSITION_MARK Name="Loop intro" Type="4" Start="0.259" End="3.227" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="9" Name="Alextrem" Artist="Tatane Antracks 01" Genre="" Kind="MP3 File" Size="16934580" TotalTime="702" AverageBpm="92.50" SampleRate="44100" Comments="8B | E9 | 93" Rating="0" Location="file://localhost/D:/Dev/CrateKey/music%20test/Alextrem.mp3" Tonality="8B" Colour="0xFF0000">
+      <TEMPO Inizio="0.087" Bpm="92.50" Metro="4/4" Battito="1"/>
+      <POSITION_MARK Name="intro" Type="0" Start="0.087" Num="0" Red="40" Green="120" Blue="255"/>
+      <POSITION_MARK Name="drop" Type="0" Start="20.844" Num="1" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="145.384" Num="2" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="249.168" Num="3" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="332.195" Num="4" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="394.465" Num="5" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="435.979" Num="6" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="477.492" Num="7" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="0" Type="0" Start="0.087" Num="-1"/>
+      <POSITION_MARK Name="16" Type="0" Start="10.465" Num="-1"/>
+      <POSITION_MARK Name="32" Type="0" Start="20.844" Num="-1"/>
+      <POSITION_MARK Name="48" Type="0" Start="31.222" Num="-1"/>
+      <POSITION_MARK Name="64" Type="0" Start="41.601" Num="-1"/>
+      <POSITION_MARK Name="80" Type="0" Start="51.979" Num="-1"/>
+      <POSITION_MARK Name="96" Type="0" Start="62.357" Num="-1"/>
+      <POSITION_MARK Name="112" Type="0" Start="72.736" Num="-1"/>
+      <POSITION_MARK Name="128" Type="0" Start="83.114" Num="-1"/>
+      <POSITION_MARK Name="144" Type="0" Start="93.492" Num="-1"/>
+      <POSITION_MARK Name="160" Type="0" Start="103.871" Num="-1"/>
+      <POSITION_MARK Name="176" Type="0" Start="114.249" Num="-1"/>
+      <POSITION_MARK Name="192" Type="0" Start="124.628" Num="-1"/>
+      <POSITION_MARK Name="208" Type="0" Start="135.006" Num="-1"/>
+      <POSITION_MARK Name="224" Type="0" Start="145.384" Num="-1"/>
+      <POSITION_MARK Name="240" Type="0" Start="155.763" Num="-1"/>
+      <POSITION_MARK Name="256" Type="0" Start="166.141" Num="-1"/>
+      <POSITION_MARK Name="272" Type="0" Start="176.519" Num="-1"/>
+      <POSITION_MARK Name="288" Type="0" Start="186.898" Num="-1"/>
+      <POSITION_MARK Name="304" Type="0" Start="197.276" Num="-1"/>
+      <POSITION_MARK Name="320" Type="0" Start="207.655" Num="-1"/>
+      <POSITION_MARK Name="336" Type="0" Start="218.033" Num="-1"/>
+      <POSITION_MARK Name="352" Type="0" Start="228.411" Num="-1"/>
+      <POSITION_MARK Name="368" Type="0" Start="238.790" Num="-1"/>
+      <POSITION_MARK Name="384" Type="0" Start="249.168" Num="-1"/>
+      <POSITION_MARK Name="400" Type="0" Start="259.546" Num="-1"/>
+      <POSITION_MARK Name="416" Type="0" Start="269.925" Num="-1"/>
+      <POSITION_MARK Name="432" Type="0" Start="280.303" Num="-1"/>
+      <POSITION_MARK Name="448" Type="0" Start="290.682" Num="-1"/>
+      <POSITION_MARK Name="464" Type="0" Start="301.060" Num="-1"/>
+      <POSITION_MARK Name="480" Type="0" Start="311.438" Num="-1"/>
+      <POSITION_MARK Name="496" Type="0" Start="321.817" Num="-1"/>
+      <POSITION_MARK Name="512" Type="0" Start="332.195" Num="-1"/>
+      <POSITION_MARK Name="528" Type="0" Start="342.573" Num="-1"/>
+      <POSITION_MARK Name="544" Type="0" Start="352.952" Num="-1"/>
+      <POSITION_MARK Name="560" Type="0" Start="363.330" Num="-1"/>
+      <POSITION_MARK Name="576" Type="0" Start="373.709" Num="-1"/>
+      <POSITION_MARK Name="592" Type="0" Start="384.087" Num="-1"/>
+      <POSITION_MARK Name="608" Type="0" Start="394.465" Num="-1"/>
+      <POSITION_MARK Name="624" Type="0" Start="404.844" Num="-1"/>
+      <POSITION_MARK Name="640" Type="0" Start="415.222" Num="-1"/>
+      <POSITION_MARK Name="656" Type="0" Start="425.601" Num="-1"/>
+      <POSITION_MARK Name="672" Type="0" Start="435.979" Num="-1"/>
+      <POSITION_MARK Name="688" Type="0" Start="446.357" Num="-1"/>
+      <POSITION_MARK Name="704" Type="0" Start="456.736" Num="-1"/>
+      <POSITION_MARK Name="720" Type="0" Start="467.114" Num="-1"/>
+      <POSITION_MARK Name="736" Type="0" Start="477.492" Num="-1"/>
+      <POSITION_MARK Name="752" Type="0" Start="487.871" Num="-1"/>
+      <POSITION_MARK Name="768" Type="0" Start="498.249" Num="-1"/>
+      <POSITION_MARK Name="784" Type="0" Start="508.628" Num="-1"/>
+      <POSITION_MARK Name="800" Type="0" Start="519.006" Num="-1"/>
+      <POSITION_MARK Name="816" Type="0" Start="529.384" Num="-1"/>
+      <POSITION_MARK Name="832" Type="0" Start="539.763" Num="-1"/>
+      <POSITION_MARK Name="848" Type="0" Start="550.141" Num="-1"/>
+      <POSITION_MARK Name="864" Type="0" Start="560.519" Num="-1"/>
+      <POSITION_MARK Name="880" Type="0" Start="570.898" Num="-1"/>
+      <POSITION_MARK Name="896" Type="0" Start="581.276" Num="-1"/>
+      <POSITION_MARK Name="912" Type="0" Start="591.655" Num="-1"/>
+      <POSITION_MARK Name="928" Type="0" Start="602.033" Num="-1"/>
+      <POSITION_MARK Name="944" Type="0" Start="612.411" Num="-1"/>
+      <POSITION_MARK Name="960" Type="0" Start="622.790" Num="-1"/>
+      <POSITION_MARK Name="976" Type="0" Start="633.168" Num="-1"/>
+      <POSITION_MARK Name="992" Type="0" Start="643.546" Num="-1"/>
+      <POSITION_MARK Name="1008" Type="0" Start="653.925" Num="-1"/>
+      <POSITION_MARK Name="1024" Type="0" Start="664.303" Num="-1"/>
+      <POSITION_MARK Name="1040" Type="0" Start="674.682" Num="-1"/>
+      <POSITION_MARK Name="1056" Type="0" Start="685.060" Num="-1"/>
+      <POSITION_MARK Name="1072" Type="0" Start="695.438" Num="-1"/>
+      <POSITION_MARK Name="Loop intro" Type="4" Start="0.087" End="5.276" Num="-1"/>
+      <POSITION_MARK Name="Loop outro" Type="4" Start="664.303" End="669.492" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="10" Name="Algorytmik- Kristal Beatt c06" Artist="" Genre="TEKNOTRIBE/MENTAL" Kind="MP3 File" Size="16816295" TotalTime="691" AverageBpm="175.00" SampleRate="44100" Comments="8B | E7 | 175" Rating="0" Location="file://localhost/D:/Dev/CrateKey/music%20test/Algorytmik-%20Kristal%20Beatt%20c06.mp3" Tonality="8B" Colour="0xFFA500">
+      <TEMPO Inizio="0.202" Bpm="175.00" Metro="4/4" Battito="2"/>
+      <POSITION_MARK Name="intro" Type="0" Start="1.230" Num="0" Red="40" Green="120" Blue="255"/>
+      <POSITION_MARK Name="drop" Type="0" Start="12.201" Num="1" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="56.087" Num="2" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="209.687" Num="3" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="275.516" Num="4" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="308.430" Num="5" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="341.344" Num="6" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="drop" Type="0" Start="396.201" Num="7" Red="255" Green="40" Blue="40"/>
+      <POSITION_MARK Name="0" Type="0" Start="0.202" Num="-1"/>
+      <POSITION_MARK Name="16" Type="0" Start="5.688" Num="-1"/>
+      <POSITION_MARK Name="32" Type="0" Start="11.173" Num="-1"/>
+      <POSITION_MARK Name="48" Type="0" Start="16.659" Num="-1"/>
+      <POSITION_MARK Name="64" Type="0" Start="22.145" Num="-1"/>
+      <POSITION_MARK Name="80" Type="0" Start="27.631" Num="-1"/>
+      <POSITION_MARK Name="96" Type="0" Start="33.116" Num="-1"/>
+      <POSITION_MARK Name="112" Type="0" Start="38.602" Num="-1"/>
+      <POSITION_MARK Name="128" Type="0" Start="44.088" Num="-1"/>
+      <POSITION_MARK Name="144" Type="0" Start="49.573" Num="-1"/>
+      <POSITION_MARK Name="160" Type="0" Start="55.059" Num="-1"/>
+      <POSITION_MARK Name="176" Type="0" Start="60.545" Num="-1"/>
+      <POSITION_MARK Name="192" Type="0" Start="66.031" Num="-1"/>
+      <POSITION_MARK Name="208" Type="0" Start="71.516" Num="-1"/>
+      <POSITION_MARK Name="224" Type="0" Start="77.002" Num="-1"/>
+      <POSITION_MARK Name="240" Type="0" Start="82.488" Num="-1"/>
+      <POSITION_MARK Name="256" Type="0" Start="87.973" Num="-1"/>
+      <POSITION_MARK Name="272" Type="0" Start="93.459" Num="-1"/>
+      <POSITION_MARK Name="288" Type="0" Start="98.945" Num="-1"/>
+      <POSITION_MARK Name="304" Type="0" Start="104.431" Num="-1"/>
+      <POSITION_MARK Name="320" Type="0" Start="109.916" Num="-1"/>
+      <POSITION_MARK Name="336" Type="0" Start="115.402" Num="-1"/>
+      <POSITION_MARK Name="352" Type="0" Start="120.888" Num="-1"/>
+      <POSITION_MARK Name="368" Type="0" Start="126.373" Num="-1"/>
+      <POSITION_MARK Name="384" Type="0" Start="131.859" Num="-1"/>
+      <POSITION_MARK Name="400" Type="0" Start="137.345" Num="-1"/>
+      <POSITION_MARK Name="416" Type="0" Start="142.831" Num="-1"/>
+      <POSITION_MARK Name="432" Type="0" Start="148.316" Num="-1"/>
+      <POSITION_MARK Name="448" Type="0" Start="153.802" Num="-1"/>
+      <POSITION_MARK Name="464" Type="0" Start="159.288" Num="-1"/>
+      <POSITION_MARK Name="480" Type="0" Start="164.773" Num="-1"/>
+      <POSITION_MARK Name="496" Type="0" Start="170.259" Num="-1"/>
+      <POSITION_MARK Name="512" Type="0" Start="175.745" Num="-1"/>
+      <POSITION_MARK Name="528" Type="0" Start="181.231" Num="-1"/>
+      <POSITION_MARK Name="544" Type="0" Start="186.716" Num="-1"/>
+      <POSITION_MARK Name="560" Type="0" Start="192.202" Num="-1"/>
+      <POSITION_MARK Name="576" Type="0" Start="197.688" Num="-1"/>
+      <POSITION_MARK Name="592" Type="0" Start="203.173" Num="-1"/>
+      <POSITION_MARK Name="608" Type="0" Start="208.659" Num="-1"/>
+      <POSITION_MARK Name="624" Type="0" Start="214.145" Num="-1"/>
+      <POSITION_MARK Name="640" Type="0" Start="219.631" Num="-1"/>
+      <POSITION_MARK Name="656" Type="0" Start="225.116" Num="-1"/>
+      <POSITION_MARK Name="672" Type="0" Start="230.602" Num="-1"/>
+      <POSITION_MARK Name="688" Type="0" Start="236.088" Num="-1"/>
+      <POSITION_MARK Name="704" Type="0" Start="241.573" Num="-1"/>
+      <POSITION_MARK Name="720" Type="0" Start="247.059" Num="-1"/>
+      <POSITION_MARK Name="736" Type="0" Start="252.545" Num="-1"/>
+      <POSITION_MARK Name="752" Type="0" Start="258.031" Num="-1"/>
+      <POSITION_MARK Name="768" Type="0" Start="263.516" Num="-1"/>
+      <POSITION_MARK Name="784" Type="0" Start="269.002" Num="-1"/>
+      <POSITION_MARK Name="800" Type="0" Start="274.488" Num="-1"/>
+      <POSITION_MARK Name="816" Type="0" Start="279.973" Num="-1"/>
+      <POSITION_MARK Name="832" Type="0" Start="285.459" Num="-1"/>
+      <POSITION_MARK Name="848" Type="0" Start="290.945" Num="-1"/>
+      <POSITION_MARK Name="864" Type="0" Start="296.431" Num="-1"/>
+      <POSITION_MARK Name="880" Type="0" Start="301.916" Num="-1"/>
+      <POSITION_MARK Name="896" Type="0" Start="307.402" Num="-1"/>
+      <POSITION_MARK Name="912" Type="0" Start="312.888" Num="-1"/>
+      <POSITION_MARK Name="928" Type="0" Start="318.373" Num="-1"/>
+      <POSITION_MARK Name="944" Type="0" Start="323.859" Num="-1"/>
+      <POSITION_MARK Name="960" Type="0" Start="329.345" Num="-1"/>
+      <POSITION_MARK Name="976" Type="0" Start="334.831" Num="-1"/>
+      <POSITION_MARK Name="992" Type="0" Start="340.316" Num="-1"/>
+      <POSITION_MARK Name="1008" Type="0" Start="345.802" Num="-1"/>
+      <POSITION_MARK Name="1024" Type="0" Start="351.288" Num="-1"/>
+      <POSITION_MARK Name="1040" Type="0" Start="356.773" Num="-1"/>
+      <POSITION_MARK Name="1056" Type="0" Start="362.259" Num="-1"/>
+      <POSITION_MARK Name="1072" Type="0" Start="367.745" Num="-1"/>
+      <POSITION_MARK Name="1088" Type="0" Start="373.231" Num="-1"/>
+      <POSITION_MARK Name="1104" Type="0" Start="378.716" Num="-1"/>
+      <POSITION_MARK Name="1120" Type="0" Start="384.202" Num="-1"/>
+      <POSITION_MARK Name="1136" Type="0" Start="389.688" Num="-1"/>
+      <POSITION_MARK Name="1152" Type="0" Start="395.173" Num="-1"/>
+      <POSITION_MARK Name="1168" Type="0" Start="400.659" Num="-1"/>
+      <POSITION_MARK Name="1184" Type="0" Start="406.145" Num="-1"/>
+      <POSITION_MARK Name="1200" Type="0" Start="411.631" Num="-1"/>
+      <POSITION_MARK Name="1216" Type="0" Start="417.116" Num="-1"/>
+      <POSITION_MARK Name="1232" Type="0" Start="422.602" Num="-1"/>
+      <POSITION_MARK Name="1248" Type="0" Start="428.088" Num="-1"/>
+      <POSITION_MARK Name="1264" Type="0" Start="433.573" Num="-1"/>
+      <POSITION_MARK Name="1280" Type="0" Start="439.059" Num="-1"/>
+      <POSITION_MARK Name="1296" Type="0" Start="444.545" Num="-1"/>
+      <POSITION_MARK Name="1312" Type="0" Start="450.031" Num="-1"/>
+      <POSITION_MARK Name="1328" Type="0" Start="455.516" Num="-1"/>
+      <POSITION_MARK Name="1344" Type="0" Start="461.002" Num="-1"/>
+      <POSITION_MARK Name="1360" Type="0" Start="466.488" Num="-1"/>
+      <POSITION_MARK Name="1376" Type="0" Start="471.973" Num="-1"/>
+      <POSITION_MARK Name="1392" Type="0" Start="477.459" Num="-1"/>
+      <POSITION_MARK Name="1408" Type="0" Start="482.945" Num="-1"/>
+      <POSITION_MARK Name="1424" Type="0" Start="488.431" Num="-1"/>
+      <POSITION_MARK Name="1440" Type="0" Start="493.916" Num="-1"/>
+      <POSITION_MARK Name="1456" Type="0" Start="499.402" Num="-1"/>
+      <POSITION_MARK Name="1472" Type="0" Start="504.888" Num="-1"/>
+      <POSITION_MARK Name="1488" Type="0" Start="510.373" Num="-1"/>
+      <POSITION_MARK Name="1504" Type="0" Start="515.859" Num="-1"/>
+      <POSITION_MARK Name="1520" Type="0" Start="521.345" Num="-1"/>
+      <POSITION_MARK Name="1536" Type="0" Start="526.831" Num="-1"/>
+      <POSITION_MARK Name="1552" Type="0" Start="532.316" Num="-1"/>
+      <POSITION_MARK Name="1568" Type="0" Start="537.802" Num="-1"/>
+      <POSITION_MARK Name="1584" Type="0" Start="543.288" Num="-1"/>
+      <POSITION_MARK Name="1600" Type="0" Start="548.773" Num="-1"/>
+      <POSITION_MARK Name="1616" Type="0" Start="554.259" Num="-1"/>
+      <POSITION_MARK Name="1632" Type="0" Start="559.745" Num="-1"/>
+      <POSITION_MARK Name="1648" Type="0" Start="565.231" Num="-1"/>
+      <POSITION_MARK Name="1664" Type="0" Start="570.716" Num="-1"/>
+      <POSITION_MARK Name="1680" Type="0" Start="576.202" Num="-1"/>
+      <POSITION_MARK Name="1696" Type="0" Start="581.688" Num="-1"/>
+      <POSITION_MARK Name="1712" Type="0" Start="587.173" Num="-1"/>
+      <POSITION_MARK Name="1728" Type="0" Start="592.659" Num="-1"/>
+      <POSITION_MARK Name="1744" Type="0" Start="598.145" Num="-1"/>
+      <POSITION_MARK Name="1760" Type="0" Start="603.631" Num="-1"/>
+      <POSITION_MARK Name="1776" Type="0" Start="609.116" Num="-1"/>
+      <POSITION_MARK Name="1792" Type="0" Start="614.602" Num="-1"/>
+      <POSITION_MARK Name="1808" Type="0" Start="620.088" Num="-1"/>
+      <POSITION_MARK Name="1824" Type="0" Start="625.573" Num="-1"/>
+      <POSITION_MARK Name="1840" Type="0" Start="631.059" Num="-1"/>
+      <POSITION_MARK Name="1856" Type="0" Start="636.545" Num="-1"/>
+      <POSITION_MARK Name="1872" Type="0" Start="642.031" Num="-1"/>
+      <POSITION_MARK Name="1888" Type="0" Start="647.516" Num="-1"/>
+      <POSITION_MARK Name="1904" Type="0" Start="653.002" Num="-1"/>
+      <POSITION_MARK Name="1920" Type="0" Start="658.488" Num="-1"/>
+      <POSITION_MARK Name="1936" Type="0" Start="663.973" Num="-1"/>
+      <POSITION_MARK Name="1952" Type="0" Start="669.459" Num="-1"/>
+      <POSITION_MARK Name="1968" Type="0" Start="674.945" Num="-1"/>
+      <POSITION_MARK Name="1984" Type="0" Start="680.431" Num="-1"/>
+      <POSITION_MARK Name="2000" Type="0" Start="685.916" Num="-1"/>
+      <POSITION_MARK Name="Loop intro" Type="4" Start="1.230" End="3.973" Num="-1"/>
+    </TRACK>
+  </COLLECTION>
+  <PLAYLISTS>
+    <NODE Type="0" Name="ROOT" Count="4">
+      <NODE Type="0" Name="SETS" Count="1">
+        <NODE Type="1" Name="2026-11-20_Soiree" KeyType="0" Entries="10">
+          <TRACK Key="6"/>
+          <TRACK Key="10"/>
+          <TRACK Key="4"/>
+          <TRACK Key="7"/>
+          <TRACK Key="8"/>
+          <TRACK Key="2"/>
+          <TRACK Key="1"/>
+          <TRACK Key="3"/>
+          <TRACK Key="9"/>
+          <TRACK Key="5"/>
+        </NODE>
+      </NODE>
+      <NODE Type="0" Name="BPM" Count="5">
+        <NODE Type="1" Name="90-95" KeyType="0" Entries="2">
+          <TRACK Key="5"/>
+          <TRACK Key="9"/>
+        </NODE>
+        <NODE Type="1" Name="130-135" KeyType="0" Entries="1">
+          <TRACK Key="3"/>
+        </NODE>
+        <NODE Type="1" Name="160-165" KeyType="0" Entries="2">
+          <TRACK Key="1"/>
+          <TRACK Key="2"/>
+        </NODE>
+        <NODE Type="1" Name="165-170" KeyType="0" Entries="3">
+          <TRACK Key="4"/>
+          <TRACK Key="7"/>
+          <TRACK Key="8"/>
+        </NODE>
+        <NODE Type="1" Name="175-180" KeyType="0" Entries="2">
+          <TRACK Key="6"/>
+          <TRACK Key="10"/>
+        </NODE>
+      </NODE>
+      <NODE Type="0" Name="KEY" Count="6">
+        <NODE Type="1" Name="4B" KeyType="0" Entries="2">
+          <TRACK Key="2"/>
+          <TRACK Key="6"/>
+        </NODE>
+        <NODE Type="1" Name="7A" KeyType="0" Entries="1">
+          <TRACK Key="3"/>
+        </NODE>
+        <NODE Type="1" Name="7B" KeyType="0" Entries="1">
+          <TRACK Key="8"/>
+        </NODE>
+        <NODE Type="1" Name="8A" KeyType="0" Entries="1">
+          <TRACK Key="4"/>
+        </NODE>
+        <NODE Type="1" Name="8B" KeyType="0" Entries="4">
+          <TRACK Key="5"/>
+          <TRACK Key="7"/>
+          <TRACK Key="9"/>
+          <TRACK Key="10"/>
+        </NODE>
+        <NODE Type="1" Name="9B" KeyType="0" Entries="1">
+          <TRACK Key="1"/>
+        </NODE>
+      </NODE>
+      <NODE Type="0" Name="ENERGIE" Count="2">
+        <NODE Type="1" Name="Chaud" KeyType="0" Entries="5">
+          <TRACK Key="4"/>
+          <TRACK Key="5"/>
+          <TRACK Key="7"/>
+          <TRACK Key="8"/>
+          <TRACK Key="9"/>
+        </NODE>
+        <NODE Type="1" Name="Moyen" KeyType="0" Entries="5">
+          <TRACK Key="1"/>
+          <TRACK Key="2"/>
+          <TRACK Key="3"/>
+          <TRACK Key="6"/>
+          <TRACK Key="10"/>
+        </NODE>
+      </NODE>
+    </NODE>
+  </PLAYLISTS>
+</DJ_PLAYLISTS>

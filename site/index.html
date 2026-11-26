@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyKey : ta musique, tes sets, ta clé USB — logiciel libre pour DJ</title>
+<meta name="description" content="MyKey est une application Windows libre et gratuite : elle comprend comment tu ranges ta musique, analyse tes morceaux, compose ton set et prépare le fichier pour Rekordbox. Tout reste sur ton ordinateur.">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="MyKey : ta musique, tes sets, ta clé USB">
+<meta property="og:description" content="Logiciel libre pour DJ : il comprend ton rangement, analyse tes morceaux, compose ton set et prépare Rekordbox. 100 % sur ton PC.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23ff7a1a' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="MyKey, haut de page"><i aria-hidden="true"></i>MyKey</a>
+    <nav aria-label="Sections">
+      <a href="#fonctions">Fonctions</a>
+      <a href="#comment">Comment ça marche</a>
+      <a href="#rangement">Ton rangement</a>
+      <a href="#telecharger">Télécharger</a>
+      <a href="#open-source">Open source</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Logiciel libre pour DJ · Windows</p>
+      <h1>Ta musique. Tes sets.<br>Ta clé USB.</h1>
+      <p class="lead">MyKey comprend comment <b>tu</b> ranges ta musique (genre, artiste, playlist, album), analyse tes morceaux, compose ton ordre de passage et prépare le fichier pour Rekordbox. Gratuit, ouvert, et <b>100&nbsp;% sur ton ordinateur</b>.</p>
+      <div class="cta">
+        <a class="btn primary" href="#telecharger">Télécharger la bêta</a>
+        <a class="btn" href="#open-source">Voir le projet open source</a>
+      </div>
+      <p class="note">Bêta pour Windows 10 et 11 · aucun compte · aucune connexion internet nécessaire.</p>
+
+      <figure class="demo" aria-labelledby="demo-cap">
+        <div class="bar" aria-hidden="true"><span class="chip"><b>12</b> morceaux</span><span class="chip">Durée <b>1 h 07</b></span><span class="chip">Ambiance <b>Vague</b></span><span class="chip">4 passages à surveiller</span></div>
+        <div class="frise" id="frise" role="img" aria-label="Frise d'un set : douze morceaux colorés selon leur tonalité sur la courbe d'énergie, avec quatre passages marqués d'un point orange ou rouge."></div>
+        <noscript><p>Illustration : la page « Set » de MyKey affiche chaque morceau comme un bloc coloré sur la courbe d'énergie.</p></noscript>
+        <figcaption id="demo-cap">La page « Set » : un bloc par morceau (largeur = durée, couleur = tonalité), un point orange ou rouge pour un passage à surveiller. Morceaux inventés pour l'illustration.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="pourquoi" class="alt">
+    <div class="wrap">
+      <p class="eyebrow">Pourquoi MyKey</p>
+      <h2>Préparer une clé USB ne devrait pas prendre la nuit.</h2>
+      <p class="sub">Les étiquettes des fichiers sont souvent fausses, la préparation est répétitive et les erreurs se découvrent en soirée. MyKey part de ce que tu as déjà fait : ton rangement.</p>
+      <div class="grid g3">
+        <article class="card"><h3>Il lit ton rangement</h3><p>Tu ranges par genre, puis par artiste ou par playlist ? MyKey lit les dossiers et en déduit le genre, l'artiste, l'album et la playlist de chaque morceau, sur plusieurs disques.</p></article>
+        <article class="card"><h3>Il garde tout chez toi</h3><p>L'analyse se fait sur ton ordinateur. Pas de compte, pas d'envoi de fichiers audio. Une seule base de données locale, effaçable d'un bouton (jamais tes fichiers).</p></article>
+        <article class="card"><h3>Il prépare Rekordbox proprement</h3><p>MyKey vérifie que chaque fichier existe avant d'exporter, te le dit clairement, puis écrit le fichier officiel à importer. C'est Rekordbox qui prépare la clé.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="fonctions">
+    <div class="wrap">
+      <p class="eyebrow">Fonctions</p>
+      <h2>Ce que MyKey fait aujourd'hui</h2>
+      <div class="grid g4">
+        <article class="card"><h3>Comprend tes dossiers</h3><p>« Genre / Artiste (ou playlist) », « Artiste / Album » ou « un dossier = une playlist ». Il te montre ce qu'il a compris avant d'appliquer.</p></article>
+        <article class="card"><h3>Plusieurs disques</h3><p>Un disque débranché passe « Hors ligne » : rien n'est perdu, tout revient en le rebranchant.</p></article>
+        <article class="card"><h3>Analyse tes morceaux</h3><p>Tempo (BPM), tonalité (roue Camelot), énergie et grille de tempo. Chaque morceau n'est analysé qu'une fois.</p></article>
+        <article class="card"><h3>Crée ton set</h3><p>Durée, ambiance (Montée, Vague, Plateau), BPM : MyKey propose l'ordre et te dit quels passages surveiller, avec un morceau « pont » si besoin.</p></article>
+        <article class="card"><h3>Listes automatiques</h3><p>Par artiste, playlist de dossier, genre, tempo, tonalité, énergie… prêtes à écouter ou à transformer en set.</p></article>
+        <article class="card"><h3>Export Rekordbox</h3><p>Fichier <code>rekordbox.xml</code> avec grilles, repères et playlists, avec barre de progression, « Ignorer » et « Retrouver mes fichiers ».</p></article>
+        <article class="card"><h3>Lecteur intégré</h3><p>Écoute tes morceaux et ton set dans l'ordre, sans quitter l'application.</p></article>
+        <article class="card"><h3>Rapide et léger</h3><p>Pensé pour des dizaines de milliers de morceaux : une bibliothèque de 27&nbsp;000 morceaux se charge et se parcourt sans effort.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="comment" class="alt">
+    <div class="wrap">
+      <p class="eyebrow">Comment ça marche</p>
+      <h2>Quatre étapes, dans l'ordre</h2>
+      <ol class="steps">
+        <li><b>Dis où est ta musique</b><span>Tu ajoutes ton dossier et tu choisis comment il est rangé. MyKey affiche ce qu'il a compris (genres, artistes, playlists, albums).</span></li>
+        <li><b>Analyse</b><span>MyKey écoute les morceaux de ton choix (un genre, un dossier…) pour trouver tempo, tonalité et énergie.</span></li>
+        <li><b>Compose ton set</b><span>Durée, ambiance, BPM : un clic, puis tu ajustes en décalant les morceaux ou en lisant les conseils de passage.</span></li>
+        <li><b>Exporte pour Rekordbox</b><span>MyKey vérifie les fichiers, écrit <code>rekordbox.xml</code>, et Rekordbox prépare ta clé USB.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="rangement">
+    <div class="wrap">
+      <p class="eyebrow">Ton rangement, compris</p>
+      <h2>Tes dossiers disent déjà tout</h2>
+      <p class="sub">MyKey lit le chemin de chaque fichier. Il n'a pas besoin de toucher au disque pour ça : c'est instantané, même avec 100&nbsp;000 morceaux.</p>
+      <div class="two">
+        <pre class="tree" aria-label="Exemple d'arborescence">Ton dossier de musique
+├─ Rap                       <span class="c">← le genre</span>
+│   └─ eminem                <span class="c">← l'artiste</span>
+│       ├─ The Eminem Show   <span class="c">← l'album</span>
+│       └─ sets / music / singles
+├─ Acide-Mental-tribe
+│   ├─ Artist                <span class="c">← conteneur</span>
+│   │   └─ DrymK
+│   └─ playlist              <span class="c">← conteneur</span>
+│       └─ bastien
+└─ morceau à plat : seulement le genre</pre>
+        <div>
+          <table>
+            <thead><tr><th>Dans le chemin…</th><th>MyKey en fait…</th></tr></thead>
+            <tbody>
+              <tr><td>1<sup>er</sup> dossier</td><td>le genre</td></tr>
+              <tr><td><code>Artist</code>, <code>artist</code></td><td>conteneur : le dossier d'après est l'artiste</td></tr>
+              <tr><td><code>playlist</code></td><td>conteneur : le dossier d'après est une playlist</td></tr>
+              <tr><td>autre dossier</td><td>l'artiste</td></tr>
+              <tr><td><code>sets</code>, <code>music</code>, <code>singles</code></td><td>un type, pas un album</td></tr>
+              <tr><td>dossier sous l'artiste</td><td>l'album</td></tr>
+            </tbody>
+          </table>
+          <p class="sub" style="margin-top:14px">Un genre ou un artiste que tu corriges à la main n'est jamais écrasé. Les étiquettes d'origine sont gardées.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="telecharger" class="alt">
+    <div class="wrap">
+      <p class="eyebrow">Télécharger</p>
+      <h2>La bêta pour Windows</h2>
+      <p class="sub">MyKey est un programme à lancer d'un double-clic (aucune installation). Windows 10 ou 11 avec le composant WebView2 (déjà présent sur la plupart des PC).</p>
+      <p style="margin-top:20px"><a class="btn primary" href="#telecharger" aria-disabled="true">Téléchargement : bientôt sur la page des versions du dépôt</a></p>
+      <div class="notice"><b>Bêta.</b> Le programme n'est pas encore signé : Windows peut afficher un avertissement au premier lancement. L'export vers Rekordbox a été vérifié fichier contre fichier avec l'ancienne version, mais le fichier de cette nouvelle version doit encore être importé dans un vrai Rekordbox : fais un essai avec quelques morceaux avant ta première vraie clé.</div>
+      <ol class="steps">
+        <li><b>Télécharge et décompresse</b><span>Un dossier <code>MyKey-beta</code> avec <code>MyKey.exe</code>.</span></li>
+        <li><b>Lance <code>MyKey.exe</code></b><span>Dans « Ma musique », ajoute ton dossier de musique et choisis comment il est rangé.</span></li>
+        <li><b>Analyse, compose, exporte</b><span>Le guide intégré (« Aide ») t'accompagne jusqu'à la clé USB.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="open-source">
+    <div class="wrap">
+      <p class="eyebrow">Open source</p>
+      <h2>Un projet libre, fait pour être regardé et amélioré</h2>
+      <p class="sub">Le code, les tests, les décisions et les erreurs sont publics. L'état réel du projet est écrit ci-dessous, sans enjolivement.</p>
+
+      <div class="grid g3">
+        <article class="card"><h3>Le cœur est en C++</h3><p>Base SQLite, dossiers multi-disques, export Rekordbox, lecteur, fenêtre native (WebView2). Testé avec Catch2.</p></article>
+        <article class="card"><h3>L'interface est web</h3><p>Next.js et TypeScript, construits en fichiers statiques servis par le cœur. Testés avec Vitest.</p></article>
+        <article class="card"><h3>L'analyse est locale</h3><p>Essentia.js (WebAssembly) dans des workers : tempo, tonalité, énergie. Rien ne quitte l'ordinateur.</p></article>
+      </div>
+
+      <h3 style="margin-top:36px">État réel du projet</h3>
+      <table class="status">
+        <thead><tr><th>Fonction</th><th>État</th><th>Détail</th></tr></thead>
+        <tbody>
+          <tr><td>Lecture du rangement des dossiers</td><td><span class="tag ok">Testé</span></td><td>Vérifié sur une vraie bibliothèque de 25 712 morceaux (22 genres, 117 artistes, 32 playlists, 605 albums).</td></tr>
+          <tr><td>Bibliothèque, listes, sets</td><td><span class="tag ok">Vu</span></td><td>27 260 morceaux repris et affichés ; création d'un set en un clic.</td></tr>
+          <tr><td>Export <code>rekordbox.xml</code></td><td><span class="tag maybe">À confirmer</span></td><td>Identique octet pour octet à l'ancienne version sur 1 008 morceaux ; pas encore importé dans Rekordbox depuis la version native.</td></tr>
+          <tr><td>Lecteur audio</td><td><span class="tag maybe">À confirmer</span></td><td>La lecture et le déplacement fonctionnent ; la qualité du son n'a pas été jugée.</td></tr>
+          <tr><td>Copie renommée, tags MP3</td><td><span class="tag no">À faire</span></td><td>Absents de la version native.</td></tr>
+          <tr><td>Bouton « Parcourir », installateur, signature</td><td><span class="tag no">À faire</span></td><td>Il faut aujourd'hui taper le chemin complet d'un dossier.</td></tr>
+          <tr><td>Autres systèmes (Mac, Linux)</td><td><span class="tag no">Non prévu</span></td><td>Le cœur utilise l'API Windows ; un portage est une bonne contribution.</td></tr>
+        </tbody>
+      </table>
+
+      <div class="two">
+        <div>
+          <h3>Contribuer</h3>
+          <p class="sub">Tout le monde peut aider : tester sur sa propre musique, signaler un rangement mal compris, améliorer les textes, ou coder.</p>
+          <ul style="margin:14px 0 0 20px; color:var(--muted)">
+            <li>Signaler un dossier que MyKey comprend mal (avec l'arborescence).</li>
+            <li>Bouton « Parcourir » (fenêtre de choix de dossier) côté C++.</li>
+            <li>Noms de conteneurs réglables (au lieu de « Artist », « playlist »…).</li>
+            <li>Copie renommée et écriture des tags MP3.</li>
+            <li>Analyse en C++ (aujourd'hui dans le navigateur intégré).</li>
+            <li>Installateur, icône, signature du programme.</li>
+            <li>Traduction anglaise, accessibilité, portages.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Construire le projet</h3>
+          <p class="sub">Windows, Visual Studio (outils C++), CMake, vcpkg, Node.js.</p>
+          <pre class="tree" style="margin-top:12px; font-size:13px">npm install
+node scripts/build-static-native.mjs
+cmake -S native -B native/build ^
+  -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake
+cmake --build native/build --config Release
+native\build\Release\ck_tests.exe
+npx vitest run</pre>
+        </div>
+      </div>
+
+      <div class="notice"><b>Licence : AGPL-3.0.</b> L'analyse embarque <em>Essentia.js</em>, publié sous <b>AGPL-3.0</b> ; MyKey est donc publié sous la même licence. Les autres composants sont sous licences permissives (SQLite : domaine public ; pugixml, nlohmann/json, cpp-httplib : MIT ; Catch2 : Boost). Le dépôt public est en cours de création.</div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <p class="eyebrow">Questions fréquentes</p>
+      <h2>FAQ</h2>
+      <details open><summary>Est-ce gratuit ?</summary><p>Oui. MyKey est un logiciel libre, sans compte ni abonnement.</p></details>
+      <details><summary>Mes fichiers audio sont-ils modifiés ?</summary><p>Non. MyKey lit tes fichiers mais n'en écrit, n'en renomme et n'en supprime aucun. Le bouton « Supprimer toutes mes données » vide seulement la base de MyKey, jamais ta musique.</p></details>
+      <details><summary>Y a-t-il un compte ou un envoi sur internet ?</summary><p>Non. Tout se passe sur ton ordinateur : l'analyse, la base de données, l'export.</p></details>
+      <details><summary>MyKey écrit-il sur ma clé USB ?</summary><p>Jamais. Il prépare le fichier officiel <code>rekordbox.xml</code> ; c'est Rekordbox qui prépare la clé.</p></details>
+      <details><summary>Et si je range ma musique autrement ?</summary><p>Tu peux choisir « Artiste / Album », « Un dossier = une playlist », ou ignorer les dossiers et garder les étiquettes des fichiers. Si ton rangement n'est pas compris, dis-le : c'est une contribution précieuse.</p></details>
+      <details><summary>Mon disque est débranché, que se passe-t-il ?</summary><p>Le dossier passe « Hors ligne » et ses morceaux sont grisés. Rien n'est supprimé : tout revient en rebranchant le disque.</p></details>
+      <details><summary>Pourquoi seulement Windows ?</summary><p>La fenêtre et une partie du cœur utilisent l'API Windows. Un portage Mac ou Linux est possible et bienvenu.</p></details>
+      <details><summary>MyKey est-il lié à AlphaTheta / Pioneer DJ ?</summary><p>Non. C'est un projet indépendant. Rekordbox est une marque d'AlphaTheta Corporation.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>MyKey</b> : projet libre et indépendant (anciennement CrateKey).</p>
+    <p>Rekordbox est une marque d'AlphaTheta Corporation. MyKey n'est ni affilié à AlphaTheta ni approuvé par elle. Les morceaux montrés sur ce site sont inventés.</p>
+  </div>
+</footer>
+<script src="frise.js"></script>
+</body>
+</html>

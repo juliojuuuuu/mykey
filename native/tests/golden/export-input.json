@@ -1,0 +1,313 @@
+{
+ "tracks": [
+  {
+   "fingerprint": "fp",
+   "bitDepth": 16,
+   "rating": 4,
+   "manualFields": [],
+   "cues": [
+    {
+     "id": "c1",
+     "kind": "hot",
+     "name": "intro",
+     "startSec": 1.336,
+     "slot": 0,
+     "color": {
+      "r": 40,
+      "g": 120,
+      "b": 255
+     },
+     "origin": "auto"
+    },
+    {
+     "id": "c2",
+     "kind": "hot",
+     "name": "sans couleur",
+     "startSec": 23.9245,
+     "slot": 3,
+     "origin": "manual"
+    },
+    {
+     "id": "c3",
+     "kind": "memory",
+     "name": "16",
+     "startSec": 0.0625,
+     "slot": -1,
+     "origin": "auto"
+    },
+    {
+     "id": "c4",
+     "kind": "loop",
+     "name": "boucle",
+     "startSec": 30,
+     "endSec": 45.5,
+     "slot": -1,
+     "origin": "manual"
+    },
+    {
+     "id": "c5",
+     "kind": "loop",
+     "name": "sans fin",
+     "startSec": 130,
+     "slot": -1,
+     "origin": "auto"
+    }
+   ],
+   "id": "t1",
+   "filePath": "F:\\music\\Tribe & Co\\L'été ❤ \"live\" <v2>.flac",
+   "fileName": "x.flac",
+   "format": "flac",
+   "sampleRate": 48000,
+   "durationSec": 404.5,
+   "sizeBytes": 31457280,
+   "title": "Ça m'a «tué» & plus",
+   "artist": "Dj Zoé, Noël",
+   "genre": "Acid Tekno",
+   "analysis": {
+    "fingerprint": "fp",
+    "analyzerVersion": "3",
+    "bpm": 174.5,
+    "bpmConfidence": 0.9,
+    "bpmAlternatives": [],
+    "key": "8A",
+    "keyName": "x",
+    "keyConfidence": 0.9,
+    "energy": 8,
+    "lufs": -10,
+    "beatgrid": {
+     "segments": [
+      {
+       "startSec": 0.277,
+       "bpm": 174.5,
+       "beatInBar": 2
+      },
+      {
+       "startSec": 120.5,
+       "bpm": 170,
+       "beatInBar": 1
+      }
+     ],
+     "downbeats": []
+    }
+   }
+  },
+  {
+   "fingerprint": "fp",
+   "bitDepth": 16,
+   "rating": 0,
+   "manualFields": [],
+   "cues": [],
+   "id": "t2",
+   "filePath": "/Users/dj/Musique/a b.mp3",
+   "fileName": "a b.mp3",
+   "format": "mp3",
+   "sampleRate": 44100,
+   "durationSec": 0.5,
+   "sizeBytes": 1234,
+   "title": "Non analysé",
+   "artist": "",
+   "genre": ""
+  },
+  {
+   "fingerprint": "fp",
+   "bitDepth": 16,
+   "rating": 5,
+   "manualFields": [],
+   "cues": [
+    {
+     "id": "c6",
+     "kind": "loop",
+     "name": "",
+     "startSec": 8,
+     "slot": -1,
+     "origin": "auto"
+    }
+   ],
+   "id": "t3",
+   "filePath": "D:/Dev/x/Over.wav",
+   "fileName": "Over.wav",
+   "format": "wav",
+   "sampleRate": 44100,
+   "durationSec": 200.49,
+   "sizeBytes": 99,
+   "title": "Demi-valeur",
+   "artist": "A",
+   "genre": "G",
+   "analysis": {
+    "fingerprint": "fp",
+    "analyzerVersion": "3",
+    "bpm": 128.125,
+    "bpmConfidence": 0.9,
+    "bpmAlternatives": [],
+    "key": "12B",
+    "keyName": "x",
+    "keyConfidence": 0.9,
+    "energy": 5,
+    "lufs": -10,
+    "beatgrid": {
+     "segments": [
+      {
+       "startSec": 0,
+       "bpm": 128.125,
+       "beatInBar": 1
+      }
+     ],
+     "downbeats": []
+    }
+   }
+  },
+  {
+   "fingerprint": "fp",
+   "bitDepth": 16,
+   "rating": 1,
+   "manualFields": [],
+   "cues": [],
+   "id": "t4",
+   "filePath": "E:\\a\\b.aiff",
+   "fileName": "b.aiff",
+   "format": "aiff",
+   "sampleRate": 44100,
+   "durationSec": 61,
+   "sizeBytes": 5,
+   "title": "Basse énergie",
+   "artist": "B",
+   "genre": "Ambient",
+   "analysis": {
+    "fingerprint": "fp",
+    "analyzerVersion": "3",
+    "bpm": 70,
+    "bpmConfidence": 0.9,
+    "bpmAlternatives": [],
+    "key": "1A",
+    "keyName": "x",
+    "keyConfidence": 0.9,
+    "energy": 2,
+    "lufs": -10,
+    "beatgrid": {
+     "segments": [
+      {
+       "startSec": 0.1,
+       "bpm": 70,
+       "beatInBar": 3
+      }
+     ],
+     "downbeats": []
+    }
+   }
+  },
+  {
+   "fingerprint": "fp",
+   "bitDepth": 16,
+   "rating": 2,
+   "manualFields": [],
+   "cues": [],
+   "id": "t5",
+   "filePath": "E:\\a\\c.m4a",
+   "fileName": "c.m4a",
+   "format": "m4a",
+   "sampleRate": 44100,
+   "durationSec": 61.5,
+   "sizeBytes": 6,
+   "title": "Chaud",
+   "artist": "C",
+   "genre": "Hard",
+   "analysis": {
+    "fingerprint": "fp",
+    "analyzerVersion": "3",
+    "bpm": 160,
+    "bpmConfidence": 0.9,
+    "bpmAlternatives": [],
+    "key": "10A",
+    "keyName": "x",
+    "keyConfidence": 0.9,
+    "energy": 9,
+    "lufs": -10,
+    "beatgrid": {
+     "segments": [
+      {
+       "startSec": 0,
+       "bpm": 160,
+       "beatInBar": 1
+      }
+     ],
+     "downbeats": []
+    }
+   }
+  },
+  {
+   "fingerprint": "fp",
+   "bitDepth": 16,
+   "rating": 3,
+   "manualFields": [],
+   "cues": [],
+   "id": "t6",
+   "filePath": "E:\\a\\d.mp3",
+   "fileName": "d.mp3",
+   "format": "mp3",
+   "sampleRate": 44100,
+   "durationSec": 300,
+   "sizeBytes": 7,
+   "title": "Moyen",
+   "artist": "D",
+   "genre": "House",
+   "analysis": {
+    "fingerprint": "fp",
+    "analyzerVersion": "3",
+    "bpm": 128,
+    "bpmConfidence": 0.9,
+    "bpmAlternatives": [],
+    "key": "1B",
+    "keyName": "x",
+    "keyConfidence": 0.9,
+    "energy": 6,
+    "lufs": -10,
+    "beatgrid": {
+     "segments": [
+      {
+       "startSec": 0,
+       "bpm": 128,
+       "beatInBar": 1
+      }
+     ],
+     "downbeats": []
+    }
+   }
+  }
+ ],
+ "sets": [
+  {
+   "name": "Soirée / Hard: 1",
+   "trackIds": [
+    "t3",
+    "t1",
+    "absent",
+    "t5"
+   ]
+  },
+  {
+   "name": "Vide",
+   "trackIds": []
+  }
+ ],
+ "cases": [
+  {
+   "name": "default",
+   "options": {},
+   "expected": "export-expected-default.xml"
+  },
+  {
+   "name": "alt",
+   "options": {
+    "commentTemplate": "{bpm} - {camelot} (E{energy})",
+    "playlists": {
+     "set": false,
+     "byBpm": true,
+     "byKey": false,
+     "byEnergy": true,
+     "bpmBucketWidth": 10
+    }
+   },
+   "expected": "export-expected-alt.xml"
+  }
+ ]
+}

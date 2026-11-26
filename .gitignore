@@ -1,0 +1,30 @@
+node_modules
+.next
+*.tsbuildinfo
+next-env.d.ts
+
+# Musique et donnees personnelles : jamais dans le depot
+music test/
+data/*.json
+data/sets/
+data/exports/
+*.png
+
+# Comptes et donnees des utilisateurs, secrets
+data/users/
+data/users.json
+.env
+.env.*
+!.env.example
+
+# Journaux de Rekordbox (noms de fichiers personnels) : ne pas suivre
+Import Log*.txt
+Export Log*.txt
+
+# cartes graphify (générées, jamais dans git)
+graphify-out/
+
+# données locales par lots et sauvegardes de migration (noms de fichiers personnels)
+data/library/
+data/analysis-cache/
+data/*.bak

@@ -1,0 +1,54 @@
+# Versions de CrateKey
+
+Un fichier par version : date et commit, ce qui change, tests, ce qu'il reste à vérifier, incidents.
+
+- [v0.1.0](v0.1.0.md) · [v0.2.0](v0.2.0.md) · [v0.3.0](v0.3.0.md) · [v0.4.0](v0.4.0.md) · [v0.5.0](v0.5.0.md)
+- [v0.6.0](v0.6.0.md) — comptes, stockage par utilisateur, déploiement sur `cratekey.julioju.com`
+- [v0.6.1](v0.6.1.md) — page Guide Rekordbox
+- [v0.7.0](v0.7.0.md) — panneau d'administration (comptes, suspension, limites, santé, sauvegardes)
+- [v0.7.1](v0.7.1.md) — case « chemin de la musique » plus claire (exemple ≠ valeur)
+- [v0.7.2](v0.7.2.md) — export du XML bloqué sans chemin complet de la musique
+- [v0.7.3](v0.7.3.md) — guide : chemin de la musique, erreur « le fichier n'existe pas »
+- [v0.8.0](v0.8.0.md) — pied de page avec la version
+- [v0.8.1](v0.8.1.md) — pages légales (brouillons à valider)
+- [v0.8.2](v0.8.2.md) — site de présentation, robots.txt, sitemap.xml
+- [v0.8.3](v0.8.3.md) — déconnexion visible sur mobile
+- [v0.8.4](v0.8.4.md) — écriture des fichiers JSON robuste (noms uniques, file d'attente, Windows)
+- [v0.8.5](v0.8.5.md) — compatibilité Mac (chemins, `~`, noms accentués, guide)
+- [v0.8.6](v0.8.6.md) — page Mon compte : changer son mot de passe
+- [v0.8.7](v0.8.7.md) — supprimer son propre compte
+- [v0.8.8](v0.8.8.md) — espace entre « Mon compte » et « Se déconnecter »
+- [v0.8.9](v0.8.9.md) — exporter mes données (JSON)
+- [v0.9.0](v0.9.0.md) — mot de passe oublié (lien par e-mail via Brevo)
+- [v0.9.1](v0.9.1.md) — importer une liste de lecture M3U/M3U8 (devient un set)
+- [v0.9.2](v0.9.2.md) — liste de lecture importable sans les fichiers audio (fiches sans analyse)
+- [v0.9.3](v0.9.3.md) — lecteur de musique (barre en bas, file, aléatoire, répétition)
+- [v0.9.4](v0.9.4.md) — lanceur local (lancer-local.bat + raccourci Bureau)
+- [v0.9.5](v0.9.5.md) — écran « Listes auto » (listes proposées par artiste, genre, tempo, tonalité, énergie, dossier)
+- [v0.9.6](v0.9.6.md) — stockage par lots et envoi incrémental (pour 17 000 puis 100 000 morceaux)
+- [v0.9.7](v0.9.7.md) — design verre dépoli, colonnes du tableau alignées
+- [v0.9.8](v0.9.8.md) — listes virtualisées (17 000 morceaux), import sans coût quadratique
+- [v0.10.0](v0.10.0.md) — importer ma collection Rekordbox (morceaux et playlists)
+- [v0.10.1](v0.10.1.md) — générateur de set (durée, forme de la soirée)
+- [v0.10.2](v0.10.2.md) — préparer ma clé USB (jauge, contrôles avant de partir)
+- [v0.11.0](v0.11.0.md) — nouveau look D : barre du haut, couleurs, lecteur
+- [v0.11.1](v0.11.1.md) — Bibliothèque version D (deck, tableau dense, arbre) + corrections téléphone
+- [v0.11.2](v0.11.2.md) — export XML bloqué si les fichiers n'existent pas + « Retrouver mes fichiers »
+- [v0.11.3](v0.11.3.md) — suivi de l'export (barres, résultat) + « Ignorer » les fichiers introuvables
+- [v0.12.0](v0.12.0.md) — CrateKey natif : squelette (cœur C++ + fenêtre WebView2)
+- [v0.12.1](v0.12.1.md) — natif : bibliothèque SQLite, routes /api/data, reprise des 27 260 morceaux
+- [v0.12.2](v0.12.2.md) — natif : dossiers multi-disques, « Retrouver mes fichiers » en C++, suivi de tâches
+- [v0.12.3](v0.12.3.md) — natif : export rekordbox.xml en C++ (identique au site), suivi et « Ignorer »
+- [v0.12.4](v0.12.4.md) — natif : la vraie interface dans la fenêtre (27 260 morceaux)
+- [v0.12.5](v0.12.5.md) — natif : lecteur audio (/api/audio avec Range)
+- [v0.12.6](v0.12.6.md) — natif : lecture d'un rekordbox.xml (pugixml)
+- [v0.12.7](v0.12.7.md) — natif : page Paramètres (dossiers de musique multi-disques)
+- [v0.12.8](v0.12.8.md) — natif : les sets (/api/sets) et leur reprise
+- [v0.12.9](v0.12.9.md) — natif : l'écran Export utilise l'export du cœur C++ (suivi, Ignorer)
+- [v0.13.0](v0.13.0.md) — MyKey : le projet est renommé, ancienne version archivée, première bêta native
+- [v0.13.1](v0.13.1.md) — l'ordre de passage ne fige plus l'écran (temps borné, fenêtre de chargement)
+- [v0.14.0](v0.14.0.md) — bêta V2 : la page Set refaite (maquette C en orange)
+- [v0.15.0](v0.15.0.md) — bêta V3 : MyKey comprend comment ta musique est rangée (genre / artiste / playlist / album) + nouveau README
+- [v0.15.1](v0.15.1.md) — bêta V4 : bouton « Supprimer toutes mes données » (base seulement, pas la musique)
+- [v0.16.0](v0.16.0.md) — bêta V5 : interface repensée (Ma musique, Accueil, Export, Aide, Réglages) + site de présentation open source
+- [v0.16.1](v0.16.1.md) — publication : licence AGPL-3.0, dépôt public juliojuuuuu/mykey (commit initial propre)

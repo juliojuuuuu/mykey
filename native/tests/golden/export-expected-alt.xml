@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<DJ_PLAYLISTS Version="1.0.0">
+  <PRODUCT Name="CrateKey" Version="0.1.0" Company="CrateKey"/>
+  <COLLECTION Entries="6">
+    <TRACK TrackID="1" Name="Ça m&apos;a «tué» &amp; plus" Artist="Dj Zoé, Noël" Genre="Acid Tekno" Kind="FLAC File" Size="31457280" TotalTime="405" AverageBpm="174.50" SampleRate="48000" Comments="175 - 8A (E8)" Rating="204" Location="file://localhost/F:/music/Tribe%20%26%20Co/L'%C3%A9t%C3%A9%20%E2%9D%A4%20%22live%22%20%3Cv2%3E.flac" Tonality="8A" Colour="0xFF0000">
+      <TEMPO Inizio="0.277" Bpm="174.50" Metro="4/4" Battito="2"/>
+      <TEMPO Inizio="120.500" Bpm="170.00" Metro="4/4" Battito="1"/>
+      <POSITION_MARK Name="intro" Type="0" Start="1.336" Num="0" Red="40" Green="120" Blue="255"/>
+      <POSITION_MARK Name="sans couleur" Type="0" Start="23.924" Num="3"/>
+      <POSITION_MARK Name="16" Type="0" Start="0.063" Num="-1"/>
+      <POSITION_MARK Name="boucle" Type="4" Start="30.000" End="45.500" Num="-1"/>
+      <POSITION_MARK Name="sans fin" Type="4" Start="130.000" End="132.824" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="2" Name="Non analysé" Artist="" Genre="" Kind="MP3 File" Size="1234" TotalTime="1" AverageBpm="0.00" SampleRate="44100" Comments=" -  (E)" Rating="0" Location="file://localhost/Users/dj/Musique/a%20b.mp3" Tonality="">
+
+    </TRACK>
+    <TRACK TrackID="3" Name="Demi-valeur" Artist="A" Genre="G" Kind="WAV File" Size="99" TotalTime="200" AverageBpm="128.13" SampleRate="44100" Comments="128 - 12B (E5)" Rating="255" Location="file://localhost/D:/Dev/x/Over.wav" Tonality="12B" Colour="0x25FDE9">
+      <TEMPO Inizio="0.000" Bpm="128.13" Metro="4/4" Battito="1"/>
+      <POSITION_MARK Name="" Type="4" Start="8.000" End="11.746" Num="-1"/>
+    </TRACK>
+    <TRACK TrackID="4" Name="Basse énergie" Artist="B" Genre="Ambient" Kind="AIFF File" Size="5" TotalTime="61" AverageBpm="70.00" SampleRate="44100" Comments="70 - 1A (E2)" Rating="51" Location="file://localhost/E:/a/b.aiff" Tonality="1A" Colour="0x0000FF">
+      <TEMPO Inizio="0.100" Bpm="70.00" Metro="4/4" Battito="3"/>
+    </TRACK>
+    <TRACK TrackID="5" Name="Chaud" Artist="C" Genre="Hard" Kind="M4A File" Size="6" TotalTime="62" AverageBpm="160.00" SampleRate="44100" Comments="160 - 10A (E9)" Rating="102" Location="file://localhost/E:/a/c.m4a" Tonality="10A" Colour="0xFF0000">
+      <TEMPO Inizio="0.000" Bpm="160.00" Metro="4/4" Battito="1"/>
+    </TRACK>
+    <TRACK TrackID="6" Name="Moyen" Artist="D" Genre="House" Kind="MP3 File" Size="7" TotalTime="300" AverageBpm="128.00" SampleRate="44100" Comments="128 - 1B (E6)" Rating="153" Location="file://localhost/E:/a/d.mp3" Tonality="1B" Colour="0xFFA500">
+      <TEMPO Inizio="0.000" Bpm="128.00" Metro="4/4" Battito="1"/>
+    </TRACK>
+  </COLLECTION>
+  <PLAYLISTS>
+    <NODE Type="0" Name="ROOT" Count="2">
+      <NODE Type="0" Name="BPM" Count="4">
+        <NODE Type="1" Name="70-80" KeyType="0" Entries="1">
+          <TRACK Key="4"/>
+        </NODE>
+        <NODE Type="1" Name="120-130" KeyType="0" Entries="2">
+          <TRACK Key="3"/>
+          <TRACK Key="6"/>
+        </NODE>
+        <NODE Type="1" Name="160-170" KeyType="0" Entries="1">
+          <TRACK Key="5"/>
+        </NODE>
+        <NODE Type="1" Name="170-180" KeyType="0" Entries="1">
+          <TRACK Key="1"/>
+        </NODE>
+      </NODE>
+      <NODE Type="0" Name="ENERGIE" Count="3">
+        <NODE Type="1" Name="Chaud" KeyType="0" Entries="2">
+          <TRACK Key="1"/>
+          <TRACK Key="5"/>
+        </NODE>
+        <NODE Type="1" Name="Moyen" KeyType="0" Entries="2">
+          <TRACK Key="3"/>
+          <TRACK Key="6"/>
+        </NODE>
+        <NODE Type="1" Name="Calme" KeyType="0" Entries="1">
+          <TRACK Key="4"/>
+        </NODE>
+      </NODE>
+    </NODE>
+  </PLAYLISTS>
+</DJ_PLAYLISTS>

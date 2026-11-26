@@ -1,0 +1,15 @@
+node_modules
+.next
+data
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+*.log
+tests
+versions
+docs
+sample
+music test
+*.png

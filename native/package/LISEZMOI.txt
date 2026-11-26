@@ -1,0 +1,63 @@
+MyKey — application native, version bêta
+===========================================
+
+Pour lancer : double-clique sur MyKey.exe.
+Aucune installation, aucun serveur, aucun navigateur à ouvrir.
+
+1) Reprendre tes morceaux, tes analyses et tes sets
+---------------------------------------------------
+Ferme MyKey, puis double-clique sur ImporterMesDonnees.bat.
+Il demande le dossier "data" de ton ancien CrateKey (celui du site local), par exemple :
+    <dossier data de l ancienne version>
+Tes fichiers d'origine ne sont PAS modifiés : tout est copié dans la base de l'application
+(%LOCALAPPDATA%\MyKey\mykey.db). Tu peux relancer l'import sans risque de doublon.
+
+2) Déclarer tes dossiers de musique ET comment tu les ranges
+------------------------------------------------------------
+Dans MyKey : onglet "Ma musique", étape 1. Ajoute le chemin complet de ton dossier de musique, par exemple
+    F:\music\Telechager par moi
+(le dossier qui contient tes genres : Rap, Early, uptempo...). Plusieurs disques possibles.
+Choisis comment il est rangé ("Genre / Artiste (ou playlist)" par défaut) : MyKey lit les dossiers pour
+trouver le genre, l'artiste, l'album et la playlist de chaque morceau (dossiers "Artist", "playlist",
+"sets", "music", "singles" compris). Il t'affiche ce qu'il a compris, puis clique sur
+"Appliquer l'organisation à ma bibliothèque". Étape 2 : "Analyser" (commence par 50 morceaux).
+Si tu déclares un dossier un cran trop haut (F:\music), MyKey te propose le bon dossier.
+Un disque débranché apparaît "Hors ligne" : rien n'est supprimé.
+Le README.md du projet explique toutes les règles.
+
+3) Exporter vers Rekordbox
+--------------------------
+Onglet "Export" > "Exporter rekordbox.xml". Une fenêtre montre la progression puis "Réussi" ou "Échec".
+Si des fichiers sont introuvables, tu peux "Ignorer" ces morceaux et exporter le reste.
+Le fichier est écrit dans %LOCALAPPDATA%\MyKey\exports\rekordbox.xml (ou le chemin que tu saisis).
+Dans Rekordbox : Préférences > Avancé > Base de données > rekordbox xml, puis importer.
+
+Nouveau dans la V2 : la page "Set" refaite
+------------------------------------------
+- En haut : durée, ambiance (Montée / Vague / Plateau), BPM, style, puis "Créer mon set".
+- Une frise : un bloc par morceau (largeur = durée, couleur = tonalité) sur la courbe d'énergie.
+  Un point orange ou rouge sur un bloc = passage à surveiller. Clique un bloc pour voir le détail
+  et le conseil de passage vers le morceau suivant.
+- À côté : la liste "Ordre de passage" (glisse une ligne pour changer l'ordre).
+- Tout ce qui est technique est rangé dans "Réglages avancés" (règles, courbe, sélection à la main,
+  "Marquer comme joué", charger un autre set).
+- Le calcul de l'ordre ne fige plus l'écran : une fenêtre "Calcul en cours" s'affiche.
+
+Ce qui marche dans cette bêta
+-----------------------------
+- Accueil (prochaine étape), Ma musique (dossiers + analyse), Bibliothèque, Listes, Set, Export, Aide, Réglages
+- Export rekordbox.xml avec suivi et "Ignorer"
+- "Retrouver mes fichiers" (onglet Export)
+
+Ce qui ne marche pas encore (à ne pas tester)
+---------------------------------------------
+- Copie renommée et écriture des tags MP3 (masquées)
+- Bouton "Parcourir" pour choisir un dossier (il faut taper le chemin complet)
+- L'analyse des morceaux déjà connus a été testée (50 sur une copie) ; la recherche de nouveaux fichiers sur le disque, non
+- Le son n'a pas été écouté par le développeur : dis-moi s'il est bon
+- Le fichier rekordbox.xml de cette appli n'a pas encore été importé dans Rekordbox (il est identique
+  à celui du site, qui, lui, a été importé avec succès)
+
+Si quelque chose plante : note ce que tu faisais et envoie-moi le message affiché.
+Pour tout remettre à zéro : Réglages > Supprimer toutes mes données
+(ça ne touche ni ta musique ni ton ancien CrateKey).

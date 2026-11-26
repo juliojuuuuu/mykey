@@ -1,0 +1,90 @@
+/* Bibliothèque, version D (maquette « Mélange »). Classes préfixées lib-. */
+.lib-body { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1024px) { .lib-body { grid-template-columns: 224px minmax(0, 1fr); } }
+
+/* arbre */
+.lib-tree { display: none; font-size: 13.5px; align-self: start; padding: 8px; border-radius: 14px; background: rgba(0, 0, 0, .18); border: 1px solid var(--line, rgba(255, 255, 255, .12)); }
+@media (min-width: 1024px) { .lib-tree { display: block; } }
+.lib-tree h3 { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--faint, #6a6e76); padding: 12px 8px 6px; }
+.lib-tree h3:first-child { padding-top: 4px; }
+.lib-ta { display: flex; justify-content: space-between; gap: 8px; width: 100%; text-align: left; padding: 6px 9px; border-radius: 7px; color: var(--muted, #9ea2aa); text-decoration: none; background: none; border: 0; cursor: pointer; font: inherit; }
+.lib-ta:hover { background: rgba(255, 255, 255, .045); color: var(--text, #eceef1); }
+.lib-ta.on { background: rgba(255, 255, 255, .085); color: var(--text, #eceef1); box-shadow: inset 2px 0 0 var(--orange, #ff7a1a); }
+.lib-ta em { font: 12px var(--mono, monospace); font-style: normal; color: var(--faint, #6a6e76); }
+.lib-ta span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lib-views { display: flex; flex-wrap: wrap; gap: 6px; }
+.lib-views .lib-ta { width: auto; border: 1px solid var(--line, rgba(255, 255, 255, .12)); }
+@media (min-width: 1024px) { .lib-views { display: none; } }
+
+.lib-work { min-width: 0; display: grid; gap: 14px; align-content: start; }
+
+/* deck */
+.lib-deck { border-radius: 16px; padding: 14px 18px; display: grid; grid-template-columns: minmax(0, 1fr) 112px; gap: 18px; align-items: center; }
+@media (max-width: 900px) { .lib-deck { grid-template-columns: minmax(0, 1fr); padding: 12px; } .lib-ring { display: none; } }
+.lib-head { display: flex; gap: 22px; align-items: flex-end; flex-wrap: wrap; margin-bottom: 10px; }
+.lib-title b { display: block; font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
+.lib-title span { color: var(--muted, #9ea2aa); }
+.lib-lcd { font: 600 38px/1 var(--mono, monospace); letter-spacing: -.03em; }
+.lib-lcd small { font: 600 11px var(--font-sans, system-ui, sans-serif); letter-spacing: .14em; color: var(--faint, #6a6e76); display: block; margin-bottom: 5px; text-transform: uppercase; }
+.lib-lcd.bpm { color: var(--orange, #ff7a1a); text-shadow: 0 0 18px rgba(255, 122, 26, .4); }
+.lib-lcd.t { font-size: 26px; color: #e9ebee; }
+.lib-lcd.t i { font-style: normal; color: var(--faint, #6a6e76); font-size: 16px; }
+@media (max-width: 900px) { .lib-lcd { font-size: 30px; } .lib-lcd.t { font-size: 22px; } }
+.lib-key { display: inline-grid; place-items: center; min-width: 40px; height: 22px; padding: 0 6px; border-radius: 6px; background: var(--k); color: #0c0d0f; font: 700 12px var(--mono, monospace); }
+.lib-key.big { height: 36px; min-width: 58px; font-size: 19px; border-radius: 8px; box-shadow: 0 0 22px -6px var(--k); }
+.lib-ebar { display: inline-flex; gap: 2px; height: 14px; align-items: flex-end; }
+.lib-ebar i { width: 4px; height: 100%; border-radius: 1px; background: rgba(255, 255, 255, .1); }
+.lib-ebar i.on { background: linear-gradient(180deg, #ff2bd6, #22e6ff); }
+.lib-ebar.big { gap: 3px; height: 36px; }
+.lib-ebar.big i { width: 6px; border-radius: 2px; }
+.lib-ebar.edit i { cursor: pointer; }
+.lib-ebar.edit i:hover { outline: 1px solid var(--orange, #ff7a1a); }
+.lib-wave { border-radius: 10px; background: rgba(0, 0, 0, .4); border: 1px solid var(--line, rgba(255, 255, 255, .12)); overflow: hidden; }
+.lib-cues { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+.lib-cue { height: 26px; padding: 0 11px; border-radius: 6px; font: 700 11.5px var(--mono, monospace); color: #0b0c0e; display: inline-flex; align-items: center; cursor: pointer; border: 0; }
+.lib-cue:hover { filter: brightness(1.12); }
+.lib-ring { width: 104px; height: 104px; border-radius: 50%; justify-self: center; display: grid; place-items: center; position: relative; box-shadow: 0 0 28px -10px var(--orange, #ff7a1a); }
+.lib-ring::before { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: #15161a; border: 1px solid var(--line, rgba(255, 255, 255, .12)); }
+.lib-ring b { position: relative; font: 600 20px var(--mono, monospace); }
+.lib-ring small { position: absolute; bottom: 24px; font: 600 9.5px system-ui, sans-serif; letter-spacing: .12em; color: var(--faint, #6a6e76); }
+.lib-empty { padding: 26px 18px; text-align: center; color: var(--muted, #9ea2aa); }
+
+/* tableau dense */
+.lib-tw { max-height: calc(100vh - 24rem); min-height: 16rem; overflow: auto; border-radius: 14px; }
+.lib-tw table.grid td { padding: 0 12px; height: 36px; white-space: nowrap; }
+.lib-tw table.grid td:first-child { width: 36px; padding-right: 0; }
+.lib-tw table.grid th { padding: 9px 12px; }
+.lib-tw table.grid tbody tr.sel td { background: rgba(255, 122, 26, .12); }
+.lib-tw table.grid tbody tr.sel td:first-child { box-shadow: inset 3px 0 0 var(--orange, #ff7a1a); }
+.lib-num { font: 13px var(--mono, monospace); font-variant-numeric: tabular-nums; }
+.lib-g { color: var(--muted, #9ea2aa); }
+.lib-in { width: 100%; background: transparent; border: 0; outline: none; color: inherit; font: inherit; padding: 2px 0; border-radius: 4px; text-overflow: ellipsis; }
+.lib-in:focus { background: rgba(0, 0, 0, .35); box-shadow: 0 0 0 1px var(--orange, #ff7a1a); padding: 2px 4px; }
+.lib-in.t { font-weight: 600; }
+.lib-in.g { color: var(--muted, #9ea2aa); }
+.lib-play { width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; color: var(--faint, #6a6e76); background: none; border: 0; cursor: pointer; }
+tr:hover .lib-play { color: var(--text, #eceef1); }
+tr.sel .lib-play { background: var(--orange, #ff7a1a); color: #1b0d00; }
+.lib-flag { font: 600 11px system-ui, sans-serif; color: var(--warn, #ffb84d); border: 1px solid rgba(255, 184, 77, .45); background: rgba(255, 184, 77, .08); padding: 2px 8px; border-radius: 999px; }
+.lib-x { color: var(--faint, #6a6e76); background: none; border: 0; cursor: pointer; display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; }
+.lib-x:hover { color: var(--bad, #ff5d6c); background: rgba(255, 255, 255, .08); }
+.lib-sel { background: rgba(8, 9, 16, .6); color: #fff; border: 1px solid var(--line, rgba(255, 255, 255, .22)); border-radius: 6px; font: 700 12px var(--mono, monospace); padding: 2px 2px; cursor: pointer; }
+@media (max-width: 900px) { .lib-tw table.grid .lib-hm { display: none; } .lib-tw { max-height: calc(100svh - 16rem); } }
+/* Doigt : cibles plus grandes pour ▶ et ✕. Le tableau garde une hauteur bornée en mobile : sans elle la fenêtre de virtualisation croit que tout est visible et dessine les 26 000 lignes. */
+@media (pointer: coarse) { .lib-play, .lib-x { width: 34px; height: 34px; } }
+
+/* outils repliables */
+.lib-tools > summary { cursor: pointer; padding: 10px 14px; font-weight: 600; list-style: none; display: flex; align-items: center; gap: 8px; }
+.lib-tools > summary::-webkit-details-marker { display: none; }
+.lib-tools > summary::before { content: ""; width: 7px; height: 7px; border-right: 2px solid var(--muted, #9ea2aa); border-bottom: 2px solid var(--muted, #9ea2aa); transform: rotate(-45deg); transition: transform .15s; }
+.lib-tools[open] > summary::before { transform: rotate(45deg); }
+.lib-tools-body { display: grid; gap: 12px; padding: 0 14px 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1280px) { .lib-tools-body { grid-template-columns: 280px minmax(0, 1fr); } }
+/* Téléphone : deck compact pour que le début du tableau reste visible sans trop défiler. */
+@media (max-width: 900px) {
+  .lib-cues { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-top: 8px; }
+  .lib-cue { flex: none; }
+  .lib-wave svg { height: 72px !important; }
+  .lib-deck .lib-ring { display: none; }
+  .lib-lcd { font-size: 26px; }
+}

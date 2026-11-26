@@ -1,0 +1,8 @@
+{
+  "name": "mykey-native",
+  "version": "0.12.4",
+  "dependencies": [
+    { "name": "cpp-httplib", "default-features": false },
+    "nlohmann-json", "catch2", "webview2", "wil", "sqlite3", "pugixml"
+  ]
+}

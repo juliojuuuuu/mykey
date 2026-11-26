@@ -1,0 +1,29 @@
+# CrateKey sur le VPS, branché sur le réseau Docker « web » où se trouve le Caddy partagé (~/proxy).
+# AUCUN port n'est publié sur l'hôte : seul Caddy atteint le site, par son nom de conteneur.
+name: cratekey
+
+services:
+  web:
+    build:
+      context: .
+      target: web
+    container_name: cratekey-web
+    restart: unless-stopped
+    env_file: .env # secret de session et code d'invitation (voir .env.example)
+    environment:
+      CRATEKEY_DATA: /data
+      BACKUP_DIR: /backups # le panneau admin y lit la date de la dernière sauvegarde
+    volumes:
+      - ./data:/data # propriétaire : uid 1000 (voir README)
+      # Dossier créé par backup.sh (lecture seule). Il doit exister avant le démarrage, sinon Docker en crée un en root.
+      - ${HOME}/cratekey-backups:/backups:ro
+    expose:
+      - "3000"
+    networks: [web]
+    mem_limit: 512m
+    cpus: 0.75
+    security_opt: [no-new-privileges:true]
+
+networks:
+  web:
+    external: true # créé par ~/proxy ; ne pas le recréer
